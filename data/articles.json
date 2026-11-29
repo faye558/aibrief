@@ -1,5 +1,135 @@
 [
   {
+    "id": "1693",
+    "slug": "who-answers-when-an-ai-agent-runs-the-business",
+    "title": "Who Answers When an AI Agent Runs the Business?",
+    "summary": "Picture this. It&#x2019;s 2 AM. An AI agent that handles the accounts for a small online store spots a supplier invoice, decides it looks fine&#x2026;",
+    "content": null,
+    "company": "Medium",
+    "category": "이커머스",
+    "date": "2026-11-29",
+    "tags": [
+      "Medium"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://medium.com/@kdjayakody/who-answers-when-an-ai-agent-runs-the-business-a7f9108a2b7c?source=rss------small_business-5",
+    "sourceName": "Medium",
+    "sources": [
+      {
+        "url": "https://medium.com/@kdjayakody/who-answers-when-an-ai-agent-runs-the-business-a7f9108a2b7c?source=rss------small_business-5",
+        "name": "Medium"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": null,
+    "type": "outlink",
+    "hidden": true
+  },
+  {
+    "id": "1694",
+    "slug": "printable-planners-and-ai-prompt-packs-honest-digital-tools",
+    "title": "Printable Planners and AI Prompt Packs: Honest Digital Tools for Productivity (Arabic & English)",
+    "summary": "Most productivity advice assumes you need another app. I have found the opposite: a printable sheet you actually see on your desk beats a&#x2026;Conti",
+    "content": null,
+    "company": "Medium",
+    "category": "이커머스",
+    "date": "2026-11-29",
+    "tags": [
+      "Medium"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://medium.com/@ahmed.m.mosaad3/printable-planners-and-ai-prompt-packs-honest-digital-tools-for-productivity-arabic-english-dc4d6fa20c25?source=rss------small_business-5",
+    "sourceName": "Medium",
+    "sources": [
+      {
+        "url": "https://medium.com/@ahmed.m.mosaad3/printable-planners-and-ai-prompt-packs-honest-digital-tools-for-productivity-arabic-english-dc4d6fa20c25?source=rss------small_business-5",
+        "name": "Medium"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": null,
+    "type": "outlink",
+    "hidden": true
+  },
+  {
+    "id": "1695",
+    "slug": "how-to-monitor-competitor-prices-stock-in-n8n-zero-ai-cost-g",
+    "title": "How to Monitor Competitor Prices & Stock in n8n (Zero AI Cost, Google Sheets + Slack)",
+    "summary": "Most &#x201C;AI price monitor&#x201D; builds I see end the same way: HTTP Request &#x2192; OpenAI &#x2192; parse the JSON &#x2192; hope.Continue readi",
+    "content": null,
+    "company": "Medium",
+    "category": "이커머스",
+    "date": "2026-11-29",
+    "tags": [
+      "Medium"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://medium.com/@youngchan.louis/how-to-monitor-competitor-prices-stock-in-n8n-zero-ai-cost-google-sheets-slack-043d3f48df2a?source=rss------ecommerce-5",
+    "sourceName": "Medium",
+    "sources": [
+      {
+        "url": "https://medium.com/@youngchan.louis/how-to-monitor-competitor-prices-stock-in-n8n-zero-ai-cost-google-sheets-slack-043d3f48df2a?source=rss------ecommerce-5",
+        "name": "Medium"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": null,
+    "type": "outlink",
+    "hidden": true
+  },
+  {
+    "id": "1696",
+    "slug": "how-to-change-clothes-in-a-photo-with-ai",
+    "title": "How to Change Clothes in a Photo With AI",
+    "summary": "A practical guide to virtual try-on: which photos work, what to expect, and how to get a result that looks realContinue reading on Medium »",
+    "content": null,
+    "company": "Medium",
+    "category": "이커머스",
+    "date": "2026-11-29",
+    "tags": [
+      "Medium"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://stevie658jjh.medium.com/how-to-change-clothes-in-a-photo-with-ai-b4fe919199fa?source=rss------ecommerce-5",
+    "sourceName": "Medium",
+    "sources": [
+      {
+        "url": "https://stevie658jjh.medium.com/how-to-change-clothes-in-a-photo-with-ai-b4fe919199fa?source=rss------ecommerce-5",
+        "name": "Medium"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": null,
+    "type": "outlink",
+    "hidden": true
+  },
+  {
+    "id": "1697",
+    "slug": "ai-went-black-friday-shopping-some-stores-locked-the-door",
+    "title": "AI Went Black Friday Shopping, Some Stores Locked the Door.",
+    "summary": "Robot shoppers are tiny today. The fight over who lets them in is not.Continue reading on Medium »",
+    "content": null,
+    "company": "Medium",
+    "category": "이커머스",
+    "date": "2026-11-29",
+    "tags": [
+      "Medium"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://unclezoom.medium.com/ai-went-black-friday-shopping-some-stores-locked-the-door-25c5444e7bf8?source=rss------ecommerce-5",
+    "sourceName": "Medium",
+    "sources": [
+      {
+        "url": "https://unclezoom.medium.com/ai-went-black-friday-shopping-some-stores-locked-the-door-25c5444e7bf8?source=rss------ecommerce-5",
+        "name": "Medium"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": null,
+    "type": "outlink",
+    "hidden": true
+  },
+  {
     "id": "1689",
     "slug": "ai-tools-for-agencies-most-lists-name-no-prices-this-one-doe",
     "title": "AI Tools for Agencies: Most Lists Name No Prices. This One Does.",
