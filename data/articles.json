@@ -1,5 +1,57 @@
 [
   {
+    "id": "1703",
+    "slug": "8-ways-small-business-owners-can-use-ai-today",
+    "title": "8 Ways Small Business Owners Can Use AI Today",
+    "summary": "Practical, low-cost jobs for a shop, cafe, coaching centre or freelancer, with a prompt to copy for each.Continue reading on Medium »",
+    "content": null,
+    "company": "Medium",
+    "category": "이커머스",
+    "date": "2026-11-30",
+    "tags": [
+      "Medium"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://medium.com/@shurmaliya/8-ways-small-business-owners-can-use-ai-today-d423bf196c03?source=rss------small_business-5",
+    "sourceName": "Medium",
+    "sources": [
+      {
+        "url": "https://medium.com/@shurmaliya/8-ways-small-business-owners-can-use-ai-today-d423bf196c03?source=rss------small_business-5",
+        "name": "Medium"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": null,
+    "type": "outlink",
+    "hidden": true
+  },
+  {
+    "id": "1704",
+    "slug": "terapeak-alternative-6-mistakes-resellers-make-when-they-out",
+    "title": "Terapeak alternative: 6 mistakes resellers make when they outgrow Product Research",
+    "summary": "A Terapeak alternative becomes worth looking for on the day you realize you spend more time typing searches into Seller Hub than buying or&#x2026;Cont",
+    "content": null,
+    "company": "Medium",
+    "category": "이커머스",
+    "date": "2026-11-30",
+    "tags": [
+      "Medium"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://medium.com/@sellercomps/terapeak-alternative-6-mistakes-resellers-make-when-they-outgrow-product-research-64b419fcd233?source=rss------ecommerce-5",
+    "sourceName": "Medium",
+    "sources": [
+      {
+        "url": "https://medium.com/@sellercomps/terapeak-alternative-6-mistakes-resellers-make-when-they-outgrow-product-research-64b419fcd233?source=rss------ecommerce-5",
+        "name": "Medium"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": null,
+    "type": "outlink",
+    "hidden": true
+  },
+  {
     "id": "1698",
     "slug": "your-business-does-not-need-to-adopt-ai-all-at-once",
     "title": "Your Business Does Not Need to Adopt AI All at Once",
@@ -45306,5 +45358,36 @@
     "slug": "ux-collective-5",
     "draft": false,
     "id": "1688"
+  },
+  {
+    "title": "라인, MinHash·k-NN 기반 유사 텍스트 필터로 콘텐츠 모더레이션 수동 모니터링 절감",
+    "summary": "LINE Plus ML 엔지니어 박희웅이 콘텐츠 유해성 판단을 위한 유사 텍스트 필터 개발 과정을 소개했다. MinHash 기반 유사 텍스트 검색과 k-NN 분류를 활용해 수동 모니터링 작업을 줄이는 접근법을 다루고 있다.",
+    "content": "## 주요 내용\n- LINE Plus 팀은 콘텐츠 유해성 판단을 위한 AI/ML 모델 개발 및 콘텐츠 모더레이션 시스템을 운영\n- MinHash 기반 유사 텍스트 검색 기법을 활용한 필터 구현\n- k-NN 분류 방식을 접목해 유사 텍스트 탐지 고도화\n- 해당 시스템을 통해 수동 모니터링 업무 감소를 목표로 함\n\n## 의미\n반복적인 유해 콘텐츠 패턴을 자동으로 감지하는 유사 텍스트 필터를 도입함으로써, 콘텐츠 모더레이션의 효율성을 높이고 운영 인력의 수동 검토 부담을 줄일 수 있는 실질적인 사례를 제시했다.",
+    "company": "라인",
+    "category": "테크블로그",
+    "date": "2026-11-30",
+    "tags": [
+      "라인",
+      "콘텐츠모더레이션",
+      "MinHash",
+      "k-NN",
+      "유사텍스트",
+      "ML엔지니어링",
+      "유해콘텐츠필터"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://techblog.lycorp.co.jp/ko/similar-text-filter-minhash-knn",
+    "sourceName": "라인",
+    "sources": [
+      {
+        "url": "https://techblog.lycorp.co.jp/ko/similar-text-filter-minhash-knn",
+        "name": "라인 — 수동 모니터링을 줄이는 유사 텍스트 필터: MinHash 기반 검색부터 k-NN 분류까지"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": null,
+    "slug": "-minhash-k-nn",
+    "draft": false,
+    "id": "1702"
   }
 ]
