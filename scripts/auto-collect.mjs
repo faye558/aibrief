@@ -387,44 +387,44 @@ const MEDIA_SOURCES = [
   {
     name: 'Creative Bloq',
     rssUrl: 'https://www.creativebloq.com/feeds/all.xml',
-    keywords: ['adobe', 'canva', 'freepik', 'shutterstock', 'monotype', 'ai design', 'design tool', 'ai art', 'generative design', 'figma'],
+    keywords: ['adobe', 'canva', 'freepik', 'shutterstock', 'monotype', 'ai design', 'design tool', 'ai art', 'generative design', 'figma', 'mcp', 'connector', 'background removal', 'vectorize', 'vectorization'],
     maxItems: 4,
   },
   {
     name: 'UX Collective',
     rssUrl: 'https://uxdesign.cc/feed',
-    keywords: ['ai design', 'ai product', 'ai ux', 'design system', 'user research', 'product design', 'figma', 'ai tool', 'workflow'],
+    keywords: ['ai design', 'ai product', 'ai ux', 'design system', 'user research', 'product design', 'figma', 'ai tool', 'workflow', 'mcp', 'connector'],
     maxItems: 4,
   },
   {
     name: 'Nielsen Norman Group',
     rssUrl: 'https://www.nngroup.com/feed/rss/',
-    keywords: ['ai', 'ux', 'usability', 'user research', 'design', 'chatbot', 'interface'],
+    keywords: ['ai', 'ux', 'usability', 'user research', 'design', 'chatbot', 'interface', 'mcp', 'connector'],
     maxItems: 3,
   },
   {
     name: 'Smashing Magazine',
     rssUrl: 'https://www.smashingmagazine.com/feed/',
-    keywords: ['ai tool', 'ai design', 'figma', 'design system', 'ux research', 'product design'],
+    keywords: ['ai tool', 'ai design', 'figma', 'design system', 'ux research', 'product design', 'mcp', 'connector'],
     maxItems: 3,
   },
   {
     name: 'Design Week',
     rssUrl: 'https://www.designweek.co.uk/feed/',
-    keywords: ['adobe', 'canva', 'ai design', 'generative ai', 'design tool', 'monotype', 'freepik'],
+    keywords: ['adobe', 'canva', 'ai design', 'generative ai', 'design tool', 'monotype', 'freepik', 'mcp', 'connector', 'background removal', 'vectorize'],
     maxItems: 3,
   },
   // AI/테크 전문
   {
     name: 'Google AI Blog',
     rssUrl: 'https://blog.google/technology/ai/rss/',
-    keywords: ['gemini', 'workspace', 'design', 'creative', 'productivity', 'multimodal', 'image generation'],
+    keywords: ['gemini', 'workspace', 'design', 'creative', 'productivity', 'multimodal', 'image generation', 'mcp', 'connector'],
     maxItems: 3,
   },
   {
     name: 'Hugging Face Blog',
     rssUrl: 'https://huggingface.co/blog/feed.xml',
-    keywords: ['image generation', 'multimodal', 'design', 'creative ai', 'text to image', 'ai tool'],
+    keywords: ['image generation', 'multimodal', 'design', 'creative ai', 'text to image', 'ai tool', 'mcp', 'connector', 'background removal', 'vectorize'],
     maxItems: 2,
   },
   {
@@ -436,19 +436,19 @@ const MEDIA_SOURCES = [
   {
     name: 'The Verge Tech',
     rssUrl: 'https://www.theverge.com/rss/index.xml',
-    keywords: ['ai tool', 'design', 'creative', 'figma', 'adobe', 'canva', 'openai product', 'google workspace', 'ai feature', 'generative ai'],
+    keywords: ['ai tool', 'design', 'creative', 'figma', 'adobe', 'canva', 'openai product', 'google workspace', 'ai feature', 'generative ai', 'mcp', 'connector'],
     maxItems: 3,
   },
   {
     name: 'Wired AI',
     rssUrl: 'https://www.wired.com/feed/tag/ai/latest/rss',
-    keywords: ['ai tool', 'creative ai', 'design', 'workplace', 'generative ai', 'ai product', 'future of work'],
+    keywords: ['ai tool', 'creative ai', 'design', 'workplace', 'generative ai', 'ai product', 'future of work', 'mcp', 'connector'],
     maxItems: 3,
   },
   {
     name: 'MIT Technology Review',
     rssUrl: 'https://www.technologyreview.com/feed/',
-    keywords: ['generative ai', 'ai design', 'creative ai', 'ai workplace', 'future of work', 'ai product'],
+    keywords: ['generative ai', 'ai design', 'creative ai', 'ai workplace', 'future of work', 'ai product', 'mcp', 'connector'],
     maxItems: 2,
   },
 
@@ -456,7 +456,7 @@ const MEDIA_SOURCES = [
   {
     name: 'PR Newswire Tech',
     rssUrl: 'https://www.prnewswire.com/rss/technology-latest-news.rss',
-    keywords: ['adobe', 'canva', 'monotype', 'anthropic', 'openai', 'figma', 'ai design tool', 'generative ai platform'],
+    keywords: ['adobe', 'canva', 'monotype', 'anthropic', 'openai', 'figma', 'ai design tool', 'generative ai platform', 'mcp', 'connector'],
     maxItems: 2,
   },
 ];
@@ -486,7 +486,7 @@ const KOREAN_SOURCES = [
   {
     name: '뉴스와이어',
     rssUrl: 'https://www.newswire.co.kr/rss.php?cat=all',
-    keywords: ['어도비', '캔바', '망고보드', '미리캔버스', '산돌', '눈누', '윤디자인', 'AI 디자인', '생성형 AI', 'AI 에이전트', '커넥터', 'MCP', '피카', 'pika', '피클', '어사이드', 'AI 도구', 'AI 서비스 출시', 'AI 기능 추가'],
+    keywords: ['어도비', '캔바', '망고보드', '미리캔버스', '산돌', '눈누', '윤디자인', 'AI 디자인', '생성형 AI', 'AI 에이전트', '커넥터', 'MCP', '피카', 'pika', '피클', '어사이드', 'AI 도구', 'AI 서비스 출시', 'AI 기능 추가', '배경 제거', '누끼', '벡터화'],
     maxItems: 3,
   },
   // ── 국내 기업 공식 테크블로그 ──
@@ -517,7 +517,7 @@ const KOREAN_SOURCES = [
   {
     name: '당근 테크블로그',
     rssUrl: 'https://medium.com/feed/daangn',
-    keywords: ['AI', 'UX', 'UI', '디자인', '프로덕트'],
+    keywords: ['AI', 'UX', 'UI', '디자인', '프로덕트', 'MCP', '커넥터'],
     maxItems: 3,
   },
   {
@@ -573,14 +573,14 @@ const KOREAN_SOURCES = [
   {
     name: '매드타임스',
     rssUrl: 'https://www.madtimes.co.kr/rss/allArticle.xml',
-    keywords: ['AI 디자인', 'AI 도구', '생성형 AI', '어도비', '캔바', '산돌', '눈누', '미리캔버스', '망고보드', 'AI 크리에이티브'],
+    keywords: ['AI 디자인', 'AI 도구', '생성형 AI', '어도비', '캔바', '산돌', '눈누', '미리캔버스', '망고보드', 'AI 크리에이티브', 'MCP', '커넥터', '배경 제거', '누끼', '누끼따기', '벡터화', '벡터 변환'],
     maxItems: 3,
     curation: true,
   },
   {
     name: '디자인정글',
     rssUrl: 'https://www.jungle.co.kr/rss/allArticle.xml',
-    keywords: ['AI 디자인', 'AI 도구', 'UX', 'UI', '어도비', '캔바', '폰트', '산돌', '눈누', '미리캔버스', '망고보드'],
+    keywords: ['AI 디자인', 'AI 도구', 'UX', 'UI', '어도비', '캔바', '폰트', '산돌', '눈누', '미리캔버스', '망고보드', 'MCP', '커넥터', '배경 제거', '누끼', '벡터화'],
     maxItems: 4,
     curation: true,
   },
@@ -914,7 +914,7 @@ function inferCompanyCategory(title, description) {
     { keywords: ['당근', 'daangn'], company: '당근', category: '테크' },
     { keywords: ['라인', 'line corp'], company: '라인', category: '테크' },
     // 광범위 AI/테크 — 특정 회사 미매칭 시 fallback
-    { keywords: ['생성ai', '생성형 ai', '생성형ai', 'llm', '대규모 언어', 'ai 에이전트', 'agentic', '인공지능 모델', 'ai model', 'multimodal', '멀티모달'], company: 'AI·테크', category: 'AI' },
+    { keywords: ['생성ai', '생성형 ai', '생성형ai', 'llm', '대규모 언어', 'ai 에이전트', 'agentic', '인공지능 모델', 'ai model', 'multimodal', '멀티모달', 'mcp', '커넥터', 'connector', '배경 제거', '누끼', '벡터화', 'vectorize', 'background removal'], company: 'AI·테크', category: 'AI' },
     { keywords: ['ux', 'ui/ux', 'ui ux', 'user experience', '사용자 경험', '서비스 기획', '프로덕트 디자인', 'product design'], company: 'UX·디자인', category: 'UX' },
     { keywords: ['스타트업', 'startup', 'saas', '플랫폼 서비스', '콘텐츠 플랫폼', '테크 트렌드', 'it 트렌드'], company: 'IT·테크', category: '테크' },
   ];
