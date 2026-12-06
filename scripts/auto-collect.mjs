@@ -430,7 +430,7 @@ const MEDIA_SOURCES = [
   {
     name: 'TechCrunch AI',
     rssUrl: 'https://techcrunch.com/category/artificial-intelligence/feed/',
-    keywords: ['design tool', 'creative ai', 'generative ai', 'ai product', 'figma', 'canva', 'adobe', 'ai startup', 'ai agent', 'mcp', 'connector', 'pika', 'workplace ai', 'productivity'],
+    keywords: ['design tool', 'creative ai', 'generative ai', 'ai product', 'figma', 'canva', 'adobe', 'ai startup', 'ai agent', 'mcp', 'connector', 'pika', 'aside browser', 'workplace ai', 'productivity'],
     maxItems: 3,
   },
   {
@@ -486,32 +486,32 @@ const KOREAN_SOURCES = [
   {
     name: '뉴스와이어',
     rssUrl: 'https://www.newswire.co.kr/rss.php?cat=all',
-    keywords: ['어도비', '캔바', '망고보드', '미리캔버스', '산돌', '눈누', '윤디자인', 'AI 디자인', '생성형 AI', 'AI 에이전트', '커넥터', 'MCP', '피카', 'pika', 'AI 도구', 'AI 서비스 출시', 'AI 기능 추가'],
+    keywords: ['어도비', '캔바', '망고보드', '미리캔버스', '산돌', '눈누', '윤디자인', 'AI 디자인', '생성형 AI', 'AI 에이전트', '커넥터', 'MCP', '피카', 'pika', '피클', '어사이드', 'AI 도구', 'AI 서비스 출시', 'AI 기능 추가'],
     maxItems: 3,
   },
   // ── 국내 기업 공식 테크블로그 ──
   {
     name: '카카오 테크블로그',
     rssUrl: 'https://tech.kakao.com/feed/',
-    keywords: ['AI', '생성AI', 'LLM', 'UX', 'UI', '디자인', 'AI 에이전트', '커넥터', 'MCP', '피카', 'pika', '추천', '검색'],
+    keywords: ['AI', '생성AI', 'LLM', 'UX', 'UI', '디자인', 'AI 에이전트', '커넥터', 'MCP', '피카', 'pika', '피클', '어사이드', '추천', '검색'],
     maxItems: 4,
   },
   {
     name: '네이버 D2',
     rssUrl: 'https://d2.naver.com/d2.atom',
-    keywords: ['AI', '생성AI', 'LLM', 'UX', 'UI', '디자인', 'AI 에이전트', '커넥터', 'MCP', '피카', 'pika'],
+    keywords: ['AI', '생성AI', 'LLM', 'UX', 'UI', '디자인', 'AI 에이전트', '커넥터', 'MCP', '피카', 'pika', '피클', '어사이드'],
     maxItems: 3,
   },
   {
     name: '토스 테크블로그',
     rssUrl: 'https://toss.tech/rss.xml',
-    keywords: ['AI', 'UX', 'UI', '디자인', '프로덕트', 'AI 에이전트', '커넥터', 'MCP', '피카', 'pika'],
+    keywords: ['AI', 'UX', 'UI', '디자인', '프로덕트', 'AI 에이전트', '커넥터', 'MCP', '피카', 'pika', '피클', '어사이드'],
     maxItems: 3,
   },
   {
     name: '우아한형제들 기술블로그',
     rssUrl: 'https://techblog.woowahan.com/feed/',
-    keywords: ['AI', 'UX', 'UI', '디자인', '추천', 'AI 에이전트', '커넥터', 'MCP', '피카', 'pika'],
+    keywords: ['AI', 'UX', 'UI', '디자인', '추천', 'AI 에이전트', '커넥터', 'MCP', '피카', 'pika', '피클', '어사이드'],
     maxItems: 3,
   },
   {
@@ -523,28 +523,28 @@ const KOREAN_SOURCES = [
   {
     name: 'LINE Engineering',
     rssUrl: 'https://engineering.linecorp.com/ko/feed',
-    keywords: ['AI', 'UX', 'UI', '디자인', 'AI 에이전트', '커넥터', 'MCP', '피카', 'pika'],
+    keywords: ['AI', 'UX', 'UI', '디자인', 'AI 에이전트', '커넥터', 'MCP', '피카', 'pika', '피클', '어사이드'],
     maxItems: 3,
   },
   // ── 국내 IT/업무환경 커뮤니티 ──
   {
     name: '요즘IT',
     rssUrl: 'https://yozm.wishket.com/magazine/rss/',
-    keywords: ['AI 도구', 'AI 에이전트', '커넥터', 'MCP', '피카', 'pika', 'AI 업무', '업무 자동화', 'AI 활용', 'AI 시대', '생성형 AI', 'AI 워크플로우', 'AI 디자인', 'PM', 'PO', '프로덕트 매니저', '비즈니스 개발', 'AI 기획', '프로덕트 전략'],
+    keywords: ['AI 도구', 'AI 에이전트', '커넥터', 'MCP', '피카', 'pika', '피클', '어사이드', 'AI 업무', '업무 자동화', 'AI 활용', 'AI 시대', '생성형 AI', 'AI 워크플로우', 'AI 디자인', 'PM', 'PO', '프로덕트 매니저', '비즈니스 개발', 'AI 기획', '프로덕트 전략'],
     maxItems: 5,
     outlink: true,
   },
   {
     name: 'disquiet',
     rssUrl: 'https://disquiet.io/feed',
-    keywords: ['AI 도구', 'AI 에이전트', '커넥터', 'MCP', '피카', 'pika', 'AI 서비스', '프로덕트', 'AI 활용', '생성형 AI', 'PM', 'PO', '기획', '비즈니스'],
+    keywords: ['AI 도구', 'AI 에이전트', '커넥터', 'MCP', '피카', 'pika', '피클', '어사이드', 'AI 서비스', '프로덕트', 'AI 활용', '생성형 AI', 'PM', 'PO', '기획', '비즈니스'],
     maxItems: 4,
     outlink: true,
   },
   {
     name: 'wanted 블로그',
     rssUrl: 'https://medium.com/feed/wantedjobs',
-    keywords: ['AI 도구', 'AI 업무', 'AI 활용', '업무 자동화', 'AI 시대', 'AI 에이전트', '커넥터', 'MCP', '피카', 'pika', 'PM', 'PO', '프로덕트', '비즈니스 개발'],
+    keywords: ['AI 도구', 'AI 업무', 'AI 활용', '업무 자동화', 'AI 시대', 'AI 에이전트', '커넥터', 'MCP', '피카', 'pika', '피클', '어사이드', 'PM', 'PO', '프로덕트', '비즈니스 개발'],
     maxItems: 3,
     outlink: true,
   },
@@ -552,7 +552,7 @@ const KOREAN_SOURCES = [
   {
     name: 'VentureBeat AI',
     rssUrl: 'https://venturebeat.com/category/ai/feed/',
-    keywords: ['ai design', 'ai tool', 'generative ai', 'ai agent', 'mcp', 'connector', 'pika', 'ai workplace', 'ai productivity', 'creative ai', 'ai feature', 'ai product', 'product manager', 'business development', 'ai strategy'],
+    keywords: ['ai design', 'ai tool', 'generative ai', 'ai agent', 'mcp', 'connector', 'pika', 'aside browser', 'ai workplace', 'ai productivity', 'creative ai', 'ai feature', 'ai product', 'product manager', 'business development', 'ai strategy'],
     maxItems: 4,
     curation: true,
   },
@@ -903,6 +903,8 @@ function inferCompanyCategory(title, description) {
     { keywords: ['perplexity', '퍼플렉시티'], company: 'Perplexity', category: 'AI' },
     { keywords: ['lg cns', 'lgcns', 'lg씨엔에스'], company: 'LG CNS', category: 'AI' },
     { keywords: ['pika', '파이카', '피카랩스', 'pika labs'], company: 'Pika', category: 'AI' },
+    { keywords: ['피클', '피클 ai', 'pickle ai'], company: '피클', category: 'AI' },
+    { keywords: ['어사이드', 'aside browser', 'aside ai', '사이드 브라우저'], company: 'Aside', category: 'AI' },
     // 테크 기업
     { keywords: ['토스', 'toss'], company: '토스', category: '테크' },
     { keywords: ['카카오', 'kakao'], company: '카카오', category: '테크' },
