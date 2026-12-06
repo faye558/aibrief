@@ -192,6 +192,8 @@ const PRIORITY_SOURCES = [
       'https://www.aitimes.com/news/articleList.html?sc_word=%EC%96%B4%EB%8F%84%EB%B9%84&view_type=sm',
       'https://zdnet.co.kr/search/?kwd=Adobe+Firefly',
     ],
+    // 검색 결과 페이지가 키워드로 실제 필터링이 안 될 때가 있어 스크래핑 결과는 2차로 검증
+    relevanceKeywords: ['어도비', 'adobe', 'firefly', 'photoshop', 'premiere'],
     maxItems: 10,
     dayWindow: 7,
   },
@@ -203,7 +205,11 @@ const PRIORITY_SOURCES = [
       'https://www.canva.com/newsroom/feed/',
       'https://www.canva.com/newsroom/rss.xml',
     ],
-    scrapeUrls: [],
+    scrapeUrls: [
+      'https://www.aitimes.com/news/articleList.html?sc_word=%EC%BA%94%EB%B0%94&view_type=sm',
+      'https://zdnet.co.kr/search/?kwd=Canva',
+    ],
+    relevanceKeywords: ['캔바', 'canva'],
     maxItems: 10,
     dayWindow: 7,
   },
@@ -1134,6 +1140,13 @@ async function processPrioritySource(source, existingUrls, existingSlugs, nextId
         for (const s of scraped) {
           const content = await fetchArticleContent(s.link);
           if (content && content.title) {
+            if (source.relevanceKeywords?.length) {
+              const text = `${content.title} ${content.description || ''}`.toLowerCase();
+              if (!source.relevanceKeywords.some((kw) => text.includes(kw.toLowerCase()))) {
+                console.log(`  skip (${source.company} 무관): ${content.title.slice(0, 60)}`);
+                continue;
+              }
+            }
             items.push({
               link: s.link,
               title: content.title,
