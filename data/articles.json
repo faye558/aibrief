@@ -1,5 +1,31 @@
 [
   {
+    "id": "1734",
+    "slug": "perplexity-seo-how-to-get-your-business-cited-by-perplexity",
+    "title": "Perplexity SEO: how to get your business cited by Perplexity AI",
+    "summary": "Practical steps to get your business cited in Perplexity answers.Continue reading on Medium »",
+    "content": null,
+    "company": "Medium",
+    "category": "이커머스",
+    "date": "2026-12-07",
+    "tags": [
+      "Medium"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://medium.com/@marketing_16146/perplexity-seo-how-to-get-your-business-cited-by-perplexity-ai-24b4f1414116?source=rss------small_business-5",
+    "sourceName": "Medium",
+    "sources": [
+      {
+        "url": "https://medium.com/@marketing_16146/perplexity-seo-how-to-get-your-business-cited-by-perplexity-ai-24b4f1414116?source=rss------small_business-5",
+        "name": "Medium"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": null,
+    "type": "outlink",
+    "hidden": true
+  },
+  {
     "id": "1728",
     "slug": "why-most-clothing-resellers-misjudge-their-profit-margins-an",
     "title": "Why Most Clothing Resellers Misjudge Their Profit Margins (And How to Calculate Real Take-Home Pay…",
@@ -46166,5 +46192,43 @@
     "communityLinks": null,
     "draft": false,
     "id": "1721"
+  },
+  {
+    "title": "Monotype — 타이포그래피, 축구의 숨겨진 무기가 되다",
+    "summary": "Monotype의 Phil Garnham이 서체(타이포그래피)가 스포츠 헤리티지의 상징으로 자리잡게 된 과정을 논의했다. 축구 분야에서 서체가 예상치 못한 중요한 역할을 하게 됐다는 내용이다.",
+    "content": "## 주요 내용\n- Monotype의 Phil Garnham이 서체가 스포츠 헤리티지의 상징이 된 방식에 대해 이야기함\n- 타이포그래피가 축구에서 예상치 못한 핵심 요소로 부상했다는 점을 다룸\n\n## 의미\n타이포그래피가 단순한 디자인 요소를 넘어 축구 클럽의 정체성과 역사적 유산을 표현하는 수단으로 인정받고 있음을 시사한다.",
+    "company": "Monotype",
+    "category": "폰트",
+    "date": "2026-12-06",
+    "tags": [
+      "타이포그래피",
+      "Monotype",
+      "축구",
+      "스포츠 브랜딩",
+      "서체 디자인"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://www.creativebloq.com/features/how-typography-became-footballs-unlikely-secret-weapon",
+    "sourceName": "Creative Bloq",
+    "sources": [
+      {
+        "url": "https://www.creativebloq.com/features/how-typography-became-footballs-unlikely-secret-weapon",
+        "name": "Creative Bloq —  How typography became football's unlikely secret weapon "
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": [
+      {
+        "name": "Reddit r/typography",
+        "url": "https://www.reddit.com/r/typography/new/"
+      },
+      {
+        "name": "Reddit r/fonts",
+        "url": "https://www.reddit.com/r/fonts/new/"
+      }
+    ],
+    "slug": "monotype-news",
+    "draft": false,
+    "id": "1733"
   }
 ]
