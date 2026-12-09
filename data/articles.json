@@ -1,5 +1,57 @@
 [
   {
+    "id": "1751",
+    "slug": "client-follow-up-email-with-ai-sent-before-your-next-client",
+    "title": "Client Follow-Up Email With AI: Sent Before Your Next Client",
+    "summary": "Three copy-paste prompts that turn a confidential client call into a follow-up email in minutes, plus what attorneys, therapists, advisors&#x2026;Cont",
+    "content": null,
+    "company": "Medium",
+    "category": "이커머스",
+    "date": "2026-12-09",
+    "tags": [
+      "Medium"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://medium.com/ai-tools-tips-and-news/client-follow-up-email-with-ai-sent-before-your-next-client-b1f08ef16e7d?source=rss------small_business-5",
+    "sourceName": "Medium",
+    "sources": [
+      {
+        "url": "https://medium.com/ai-tools-tips-and-news/client-follow-up-email-with-ai-sent-before-your-next-client-b1f08ef16e7d?source=rss------small_business-5",
+        "name": "Medium"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": null,
+    "type": "outlink",
+    "hidden": true
+  },
+  {
+    "id": "1752",
+    "slug": "ai-search-optimization-how-to-get-your-business-named-by-cha",
+    "title": "AI Search Optimization: How to Get Your Business Named by ChatGPT, Gemini and Perplexity",
+    "summary": "A plain guide for business owners: what AI search optimization is, what LLM SEO really involves, and how to choose an AI SEO agency.Continue reading o",
+    "content": null,
+    "company": "Medium",
+    "category": "이커머스",
+    "date": "2026-12-09",
+    "tags": [
+      "Medium"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://medium.com/@techauditpros/ai-search-optimization-how-to-get-your-business-named-by-chatgpt-gemini-and-perplexity-4c0dbf82cf40?source=rss------small_business-5",
+    "sourceName": "Medium",
+    "sources": [
+      {
+        "url": "https://medium.com/@techauditpros/ai-search-optimization-how-to-get-your-business-named-by-chatgpt-gemini-and-perplexity-4c0dbf82cf40?source=rss------small_business-5",
+        "name": "Medium"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": null,
+    "type": "outlink",
+    "hidden": true
+  },
+  {
     "id": "1745",
     "slug": "the-customer-isnt-finding-you-anymore-their-ai-is",
     "title": "The Customer Isn’t Finding You Anymore. Their AI Is.",
@@ -46658,5 +46710,34 @@
     "communityLinks": null,
     "draft": false,
     "id": "1744"
+  },
+  {
+    "slug": "ai-wpp-generate",
+    "title": "WPP 미디어, 2026년 글로벌 광고 시장 성장률 11%로 상향 조정… 생성형 AI 검색 광고가 성장의 주동력",
+    "summary": "글로벌 광고 시장의 성장 전망이 상향되는 가운데 생성형 AI 기반 검색 광고가 새로운 성장 엔진으로 부상하고 있으며, 이는 광고 플랫폼의 지형도 재편을 예고하고 있습니다.",
+    "content": "## 큐레이션 노트\n\n광고 시장의 성장 전망치 상향은 AI 기술이 단순한 혁신 도구를 넘어 실제 비즈니스 성과로 연결되고 있음을 시사합니다. 특히 검색 광고 영역에서 생성형 AI의 급성장은 전통적 검색 광고 생태계의 변화를 의미하며, 광고주와 플랫폼 사업자들에게 새로운 기회 포착의 필요성을 강조합니다. 이는 단순히 광고 산업뿐 아니라 AI 기술의 상용화 속도와 ROI 가시화라는 거시적 트렌드를 반영하는 중요한 신호입니다.",
+    "company": "AI·테크",
+    "category": "AI",
+    "date": "2026-12-09",
+    "tags": [
+      "생성형AI",
+      "광고시장",
+      "검색광고",
+      "AI마케팅",
+      "디지털광고",
+      "시장전망"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://www.madtimes.co.kr/news/articleView.html?idxno=30003",
+    "sourceName": "매드타임스",
+    "sources": [
+      {
+        "url": "https://www.madtimes.co.kr/news/articleView.html?idxno=30003",
+        "name": "매드타임스 — WPP 미디어, 2026년 글로벌 광고 시장 성장률 11%로 상향… 생성형 AI 검색 광고 급성장"
+      }
+    ],
+    "communityLinks": null,
+    "draft": false,
+    "id": "1750"
   }
 ]
