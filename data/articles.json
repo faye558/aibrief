@@ -1,5 +1,31 @@
 [
   {
+    "id": "1756",
+    "slug": "your-ai-image-feature-costs-more-than-the-pricing-page-said",
+    "title": "Your AI Image Feature Costs More Than the Pricing Page Said. Here’s Why.",
+    "summary": "Generating an image costs a few cents. Throwing images away is where the money goes. Build around acceptance rate, not per-image price.Continue readin",
+    "content": null,
+    "company": "Medium",
+    "category": "이커머스",
+    "date": "2026-12-10",
+    "tags": [
+      "Medium"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://medium.com/@subham11/your-ai-image-feature-costs-more-than-the-pricing-page-said-heres-why-18ea93d242de?source=rss------ecommerce-5",
+    "sourceName": "Medium",
+    "sources": [
+      {
+        "url": "https://medium.com/@subham11/your-ai-image-feature-costs-more-than-the-pricing-page-said-heres-why-18ea93d242de?source=rss------ecommerce-5",
+        "name": "Medium"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": null,
+    "type": "outlink",
+    "hidden": true
+  },
+  {
     "id": "1751",
     "slug": "client-follow-up-email-with-ai-sent-before-your-next-client",
     "title": "Client Follow-Up Email With AI: Sent Before Your Next Client",
@@ -46739,5 +46765,105 @@
     "communityLinks": null,
     "draft": false,
     "id": "1750"
+  },
+  {
+    "title": "Prezi, Canva 앱 출시…프레젠테이션을 인터랙티브 경험으로 전환",
+    "summary": "Prezi가 Canva용 앱을 공식 출시하며 두 플랫폼 간 통합을 발표했다. 이번 연동을 통해 사용자는 Canva에서 제작한 프레젠테이션을 Prezi의 인터랙티브 학습 경험으로 전환할 수 있게 된다.",
+    "content": "## 주요 내용\n- Prezi가 Canva 플랫폼용 앱을 출시했다고 발표\n- Prezi는 현재 195개국에서 사용되는 인터랙티브 학습 플랫폼\n- 이번 통합(integration)을 통해 Canva 프레젠테이션을 인터랙티브 경험으로 전환 가능\n\n## 의미\n195개국에서 활용되는 Prezi와 Canva의 통합은 프레젠테이션 제작·활용 방식을 확장하며, 두 플랫폼 사용자 모두에게 인터랙티브 콘텐츠 제작 접근성을 높이는 의미를 갖는다.",
+    "company": "Canva",
+    "category": "디자인툴",
+    "date": "2026-12-09",
+    "tags": [
+      "Prezi",
+      "Canva",
+      "프레젠테이션",
+      "인터랙티브",
+      "앱통합"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://www.prnewswire.com/news-releases/prezi-launches-canva-app-to-turn-presentations-into-interactive-experiences-302962285.html",
+    "sourceName": "Canva 공식",
+    "sources": [
+      {
+        "url": "https://www.prnewswire.com/news-releases/prezi-launches-canva-app-to-turn-presentations-into-interactive-experiences-302962285.html",
+        "name": "Canva 공식 — Prezi Launches Canva App to Turn Presentations into Interactive Experiences"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": [
+      {
+        "name": "Reddit r/canva",
+        "url": "https://www.reddit.com/r/canva/new/"
+      },
+      {
+        "name": "Reddit r/graphic_design",
+        "url": "https://www.reddit.com/r/graphic_design/new/"
+      },
+      {
+        "name": "클리앙 검색: 캔바",
+        "url": "https://www.clien.net/service/search?q=%EC%BA%94%EB%B0%94&sort=latest"
+      }
+    ],
+    "slug": "canva-prezi-launch",
+    "draft": false,
+    "id": "1753"
+  },
+  {
+    "title": "카카오, if(kakao)26 기술 발표를 AI 숏츠로 자동 변환하며 얻은 편집·검토 설계 교훈",
+    "summary": "카카오는 if(kakao)26 컨퍼런스의 기술 세션을 숏츠로 변환하는 자동화 과정에서 구간 선택, 화면 생성, 검토·수정, 원본 추적, 업로드 확인 등의 절차를 구축했다. 이 글은 해당 과정에서 드러난 문제점과 설계가 변경된 이유를 소개한다. 기술 발표의 1분 분량에는 전후 맥락이 따라오기 때문에, 단순 자동화만으로는 해결하기 어려운 편집과 검토의 경계 문제가 존재한다고 밝혔다.",
+    "content": "## 주요 내용\n- if(kakao)26 기술 세션을 숏츠 형식으로 자동 변환하는 파이프라인 구축\n- 구간 선택 및 화면 생성 기능에 검토·수정, 원본 추적, 업로드 확인 절차를 추가\n- 컨퍼런스 발표에서 짧게 소개하고 싶은 순간(모델 성능 개선, 시스템 변경 이유, 운영 중 발견한 제약 등)을 숏츠로 전달하려는 시도\n- 기술 발표의 1분 클립에는 앞뒤 조건이 따라온다는 점에서 자동화 설계의 한계와 변경 이유가 드러남\n\n## 의미\n기술 발표 콘텐츠의 AI 기반 숏츠 자동화 과정에서 단순 자동화를 넘어 인간 검토와 AI 편집의 역할 경계를 어떻게 설계할지에 대한 실질적인 고민을 공유했다는 점에서 의미가 있다.",
+    "company": "카카오",
+    "category": "테크",
+    "date": "2026-12-08",
+    "tags": [
+      "카카오",
+      "AI편집",
+      "숏츠자동화",
+      "if(kakao)26",
+      "콘텐츠자동화"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://tech.kakao.com/posts/852",
+    "sourceName": "카카오 테크블로그",
+    "sources": [
+      {
+        "url": "https://tech.kakao.com/posts/852",
+        "name": "카카오 테크블로그 — if(kakao)26 기술 발표를 숏츠 자동화로 만들며 배운 AI 편집과 검토의 경계"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": null,
+    "slug": "-announce-2",
+    "draft": false,
+    "id": "1754"
+  },
+  {
+    "slug": "ai-geo-2",
+    "title": "함샤우트 글로벌, 2년 연속 3관왕 수상 - AI 크리에이티브와 GEO 역량 인정받아",
+    "summary": "국내 디지털 광고 에이전시의 AI 기반 크리에이티브 역량과 글로벌 확장 능력이 업계에서 공식 인정받기 시작했다는 신호로, 한국 광고 시장의 AI 도입 가속화 추세를 보여준다.",
+    "content": "## 큐레이션 노트\n\n디지털 광고 대상의 2년 연속 중복 수상은 국내 광고 업계에서 AI와 데이터 기반 솔루션이 단순한 도구에서 핵심 경쟁력으로 인정받고 있음을 의미한다. 특히 GEO(지역 타겟팅) 역량의 평가는 글로벌 광고 시장에서의 지역화 전략이 중요해지는 현황을 반영하며, 이는 국내 에이전시들도 국제 경쟁력을 갖춰야 한다는 메시지를 전달한다.",
+    "company": "AI·테크",
+    "category": "AI",
+    "date": "2026-12-10",
+    "tags": [
+      "AI 광고",
+      "디지털 마케팅",
+      "광고 에이전시",
+      "크리에이티브 기술",
+      "GEO 타겟팅",
+      "한국 광고산업"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://www.madtimes.co.kr/news/articleView.html?idxno=30025",
+    "sourceName": "매드타임스",
+    "sources": [
+      {
+        "url": "https://www.madtimes.co.kr/news/articleView.html?idxno=30025",
+        "name": "매드타임스 — “AI 크리에이티브·GEO 역량 인정받아” 함샤우트 글로벌, ‘2026 대한민국 디지털 광고 대상’ 2년 연속 3관왕"
+      }
+    ],
+    "communityLinks": null,
+    "draft": false,
+    "id": "1755"
   }
 ]
