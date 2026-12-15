@@ -1,5 +1,83 @@
 [
   {
+    "id": "1775",
+    "slug": "ai-for-your-small-business-ask-for-reviews-and-reply-well",
+    "title": "AI for Your Small Business: Ask for Reviews and Reply Well",
+    "summary": "A happy customer tells her family. An unhappy customer tells everyone. That is why reviews matter so much for a small business &#x2014; and why&#x2026",
+    "content": null,
+    "company": "Medium",
+    "category": "이커머스",
+    "date": "2026-12-15",
+    "tags": [
+      "Medium"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://medium.com/@moon52alam/ai-for-your-small-business-ask-for-reviews-and-reply-well-4570aeb6036e?source=rss------small_business-5",
+    "sourceName": "Medium",
+    "sources": [
+      {
+        "url": "https://medium.com/@moon52alam/ai-for-your-small-business-ask-for-reviews-and-reply-well-4570aeb6036e?source=rss------small_business-5",
+        "name": "Medium"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": null,
+    "type": "outlink",
+    "hidden": true
+  },
+  {
+    "id": "1776",
+    "slug": "two-ai-tools-are-enough-for-most-one-person-businesses",
+    "title": "Two AI Tools Are Enough for Most One-Person Businesses",
+    "summary": "Why solo business owners should skip the AI app pile-up, which two tools actually earn their place, and how to choose yoursContinue reading on Medium",
+    "content": null,
+    "company": "Medium",
+    "category": "이커머스",
+    "date": "2026-12-15",
+    "tags": [
+      "Medium"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://medium.com/@vellumnotes/two-ai-tools-are-enough-for-most-one-person-businesses-98dca58cb213?source=rss------small_business-5",
+    "sourceName": "Medium",
+    "sources": [
+      {
+        "url": "https://medium.com/@vellumnotes/two-ai-tools-are-enough-for-most-one-person-businesses-98dca58cb213?source=rss------small_business-5",
+        "name": "Medium"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": null,
+    "type": "outlink",
+    "hidden": true
+  },
+  {
+    "id": "1777",
+    "slug": "thailand-to-amazon-canada-fba-a-sellers-guide",
+    "title": "Thailand to Amazon Canada FBA: a seller’s guide",
+    "summary": "Prep after July 2026, importer of record, CBSA registration, GST and live sample rates for sellers shipping from Thailand to Amazon.ca.Continue readin",
+    "content": null,
+    "company": "Medium",
+    "category": "이커머스",
+    "date": "2026-12-15",
+    "tags": [
+      "Medium"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://medium.com/thai-nexus/thailand-to-amazon-canada-fba-a-sellers-guide-f0abdb350650?source=rss------ecommerce-5",
+    "sourceName": "Medium",
+    "sources": [
+      {
+        "url": "https://medium.com/thai-nexus/thailand-to-amazon-canada-fba-a-sellers-guide-f0abdb350650?source=rss------ecommerce-5",
+        "name": "Medium"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": null,
+    "type": "outlink",
+    "hidden": true
+  },
+  {
     "id": "1767",
     "slug": "aiconsvo",
     "title": "その「あとで返信」、来店のチャンスを逃していませんか？店舗AI「Consvo」無料トライアル募集",
@@ -47333,5 +47411,66 @@
     "slug": "-deciml",
     "draft": false,
     "id": "1766"
+  },
+  {
+    "title": "네이버, MCP 기반 프롬프팅으로 실사 느낌 AI 광고 영상 제작 방법 공개",
+    "summary": "네이버가 사내 기술 교류 행사 'NAVER Engineering Day 10th'에서 발표된 세션을 공개했다. 실사에 가까운 AI 인물을 생성하고, 이를 활용해 광고 영상 및 K-pop 댄스 쇼츠 등 긴 영상을 제작하는 데 필요한 프롬프트 작성 방법을 다룬다.",
+    "content": "## 주요 내용\n- 실사에 가까운 AI 인물 이미지 생성 방법 소개\n- MCP Registry 및 시각적 프롬프팅 활용법 공유\n- 광고 이미지·영상 제작 및 K-pop 댄스 쇼츠 제작 사례 포함\n- AI로 이미지·영상을 만드는 데 관심 있는 개발자 및 MCP 활용법이 궁금한 사람을 대상으로 함\n\n## 의미\nNAVER Engineering Day는 2016년부터 이어온 사내 개발자 행사로, 이번 세션 공개를 통해 AI 기반 영상 제작에 관심 있는 개발자들에게 실무 활용 가능한 프롬프팅 기법을 공유한다는 점에서 의미가 있다.",
+    "company": "네이버",
+    "category": "테크블로그",
+    "date": "2026-12-14",
+    "tags": [
+      "네이버",
+      "MCP",
+      "AI영상제작",
+      "프롬프팅",
+      "생성AI",
+      "NAVER Engineering Day"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://d2.naver.com/helloworld/3951194",
+    "sourceName": "네이버 D2",
+    "sources": [
+      {
+        "url": "https://d2.naver.com/helloworld/3951194",
+        "name": "네이버 D2 — 실사 느낌 광고 영상 제작을 위한 harness MCP 기반 프롬프팅"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": null,
+    "slug": "-mcp-release-2",
+    "draft": false,
+    "id": "1773"
+  },
+  {
+    "slug": "ai-data-3",
+    "title": "당신의 데이터를 수집하는 5가지 숨겨진 AI 설정, 그리고 비활성화하는 방법",
+    "summary": "주요 기술 기업들이 사용자 모르게 AI 학습을 위해 개인 데이터를 수집하는 관행이 드러나면서, 데이터 프라이버시와 기업의 AI 개발 욕구 간의 근본적인 긴장이 소비자 수준에서 가시화되고 있다.",
+    "content": "## 큐레이션 노트\n\nAI 시대의 도래와 함께 기업들의 데이터 활용이 점점 더 광범위해지고 있는 가운데, 사용자가 명시적으로 동의하지 않은 채 데이터가 수집되는 구조가 존재한다는 것은 AI 거버넌스와 투명성 논의의 중요성을 재강조한다. 개인 정보 보호와 AI 발전이라는 두 가치 사이에서 소비자의 선택권을 어느 정도 보장할 것인가는 향후 디지털 생태계의 신뢰도를 결정할 핵심 쟁점이 될 것으로 보인다.",
+    "company": "AI·테크",
+    "category": "AI",
+    "date": "2026-12-14",
+    "tags": [
+      "데이터프라이버시",
+      "AI윤리",
+      "소비자권리",
+      "투명성",
+      "Google",
+      "Microsoft",
+      "Adobe",
+      "Meta"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://www.fastcompany.com/91647258/turn-off-ai-training-google-microsoft-adobe-x-meta?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+    "sourceName": "Fast Company",
+    "sources": [
+      {
+        "url": "https://www.fastcompany.com/91647258/turn-off-ai-training-google-microsoft-adobe-x-meta?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+        "name": "Fast Company — 5 hidden AI settings harvesting your data, and how to disable them"
+      }
+    ],
+    "communityLinks": null,
+    "draft": false,
+    "id": "1774"
   }
 ]
