@@ -1,5 +1,57 @@
 [
   {
+    "id": "1792",
+    "slug": "where-to-put-a-google-review-qr-code-in-your-shop-and-why-mo",
+    "title": "Where to put a Google review QR code in your shop (and why most get ignored)",
+    "summary": "Many shops already have a QR code for Google reviews somewhere. Often it is a printout taped to the wall behind the counter, slightly&#x2026;Continue",
+    "content": null,
+    "company": "Medium",
+    "category": "이커머스",
+    "date": "2026-12-16",
+    "tags": [
+      "Medium"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://medium.com/@revuodigital/where-to-put-a-google-review-qr-code-in-your-shop-and-why-most-get-ignored-9ebc75e53cad?source=rss------small_business-5",
+    "sourceName": "Medium",
+    "sources": [
+      {
+        "url": "https://medium.com/@revuodigital/where-to-put-a-google-review-qr-code-in-your-shop-and-why-most-get-ignored-9ebc75e53cad?source=rss------small_business-5",
+        "name": "Medium"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": null,
+    "type": "outlink",
+    "hidden": true
+  },
+  {
+    "id": "1793",
+    "slug": "how-ai-assistants-like-chatgpt-decide-which-businesses-to-re",
+    "title": "How AI assistants like ChatGPT decide which businesses to recommend",
+    "summary": "&#x201C;What&#x2019;s a good dentist near me that&#x2019;s open on Saturdays?&#x201D; More and more people type questions like that into an AI assista",
+    "content": null,
+    "company": "Medium",
+    "category": "이커머스",
+    "date": "2026-12-16",
+    "tags": [
+      "Medium"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://medium.com/@muhammadkhizrkhan/how-ai-assistants-like-chatgpt-decide-which-businesses-to-recommend-1ea4d519e621?source=rss------small_business-5",
+    "sourceName": "Medium",
+    "sources": [
+      {
+        "url": "https://medium.com/@muhammadkhizrkhan/how-ai-assistants-like-chatgpt-decide-which-businesses-to-recommend-1ea4d519e621?source=rss------small_business-5",
+        "name": "Medium"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": null,
+    "type": "outlink",
+    "hidden": true
+  },
+  {
     "id": "1786",
     "slug": "ai-native-jojigeuro-ganeun-gil-oneului-munseoga-naeil-aiui-j",
     "title": "AI Native 조직으로 가는 길 ― 오늘의 문서가 내일 AI의 지식이 되기까지",
@@ -47832,5 +47884,91 @@
     "communityLinks": null,
     "draft": false,
     "id": "1785"
+  },
+  {
+    "title": "Adobe·Anthropic·Palo Alto Networks 등, Constellation Research 2026 엔터프라이즈 어워드 수상",
+    "summary": "Constellation Research가 2026 엔터프라이즈 어워드 수상 기업을 발표했으며, Anthropic, Palo Alto Networks, Adobe, ServiceNow, Databricks가 최고 영예를 차지했다. 보안 분야 리더인 Palo Alto Networks가 2026 최상위 자리를 차지한 것으로 알려졌다.",
+    "content": "## 주요 내용\n- Constellation Research가 '2026 엔터프라이즈 어워드' 수상 기업 발표\n- Anthropic, Palo Alto Networks, Adobe, ServiceNow, Databricks가 최고 영예 수상\n- 보안 기업 Palo Alto Networks가 2026년 최상위 수상 기업으로 선정\n\n## 의미\nConstellation Research의 이번 어워드는 2026년 주요 기술 분야에서 두각을 나타낸 기업들을 선정한 것으로, AI·보안·데이터 플랫폼 등 다양한 분야의 선도 기업들이 인정받았다.",
+    "company": "Adobe",
+    "category": "디자인툴",
+    "date": "2026-12-16",
+    "tags": [
+      "Adobe",
+      "Anthropic",
+      "Palo Alto Networks",
+      "ServiceNow",
+      "Databricks",
+      "엔터프라이즈 어워드",
+      "Constellation Research"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://www.prnewswire.com/news-releases/anthropic-palo-alto-networks-adobe-servicenow-and-databricks-lead-top-honors-in-constellation-researchs-2026-enterprise-awards-302968891.html",
+    "sourceName": "Adobe 공식",
+    "sources": [
+      {
+        "url": "https://www.prnewswire.com/news-releases/anthropic-palo-alto-networks-adobe-servicenow-and-databricks-lead-top-honors-in-constellation-researchs-2026-enterprise-awards-302968891.html",
+        "name": "Adobe 공식 — Anthropic, Palo Alto Networks, Adobe, ServiceNow, and Databricks Lead Top Honors in Constellation Research's 2026 Enterprise Awards"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": [
+      {
+        "name": "Reddit r/adobe",
+        "url": "https://www.reddit.com/r/adobe/new/"
+      },
+      {
+        "name": "Reddit r/graphic_design",
+        "url": "https://www.reddit.com/r/graphic_design/new/"
+      },
+      {
+        "name": "클리앙 검색: 어도비",
+        "url": "https://www.clien.net/service/search?q=%EC%96%B4%EB%8F%84%EB%B9%84&sort=latest"
+      }
+    ],
+    "slug": "adobe-palo-alto-networks",
+    "draft": false,
+    "id": "1790"
+  },
+  {
+    "title": "Anthropic, 나스닥 상장과 함께 260억 달러 규모 투자 유치… 반도체 5개 종목 연계",
+    "summary": "Anthropic이 티커 'ANT'로 나스닥에 상장하며 주식 거래를 시작했으며, 이번 상장은 반도체 업계와 밀접하게 연결되어 있다. IPO는 11월 20일 종료되었으며, 260억 달러 규모의 투자 유치와 함께 5개 반도체 종목이 상장과 연계된 것으로 알려졌다.",
+    "content": "## 주요 내용\n- Anthropic(클로드 개발사)이 나스닥에 티커 'ANT'로 상장\n- IPO는 11월 20일 종료\n- 260억 달러 규모의 투자 유치(placement) 진행\n- 5개 반도체(칩) 관련 종목이 이번 나스닥 데뷔와 연계\n\n## 의미\nAnthropic의 나스닥 상장은 AI 기업의 대형 IPO로서 반도체 업계와의 긴밀한 연관성을 보여주며, 260억 달러 규모의 자금 조달은 AI 인프라 투자 확대에 주목할 만한 사건으로 평가된다.",
+    "company": "Anthropic",
+    "category": "AI",
+    "date": "2026-12-16",
+    "tags": [
+      "Anthropic",
+      "나스닥상장",
+      "IPO",
+      "반도체",
+      "Claude"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://www.prnewswire.com/news-releases/a-26-billion-placement-puts-five-chip-names-inside-the-claude-developers-nasdaq-debut-302969657.html",
+    "sourceName": "PR Newswire Tech",
+    "sources": [
+      {
+        "url": "https://www.prnewswire.com/news-releases/a-26-billion-placement-puts-five-chip-names-inside-the-claude-developers-nasdaq-debut-302969657.html",
+        "name": "PR Newswire Tech — A $26 Billion Placement Puts Five Chip Names Inside the Claude Developer's Nasdaq Debut"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": [
+      {
+        "name": "Reddit r/ClaudeAI",
+        "url": "https://www.reddit.com/r/ClaudeAI/new/"
+      },
+      {
+        "name": "클리앙 검색: 클로드",
+        "url": "https://www.clien.net/service/search?q=%ED%81%B4%EB%A1%9C%EB%93%9C&sort=latest"
+      },
+      {
+        "name": "디스크립 검색: Claude",
+        "url": "https://www.disquiet.io/search?q=Claude"
+      }
+    ],
+    "slug": "anthropic-invest-chip",
+    "draft": false,
+    "id": "1791"
   }
 ]
