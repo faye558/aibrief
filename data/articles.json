@@ -1,5 +1,31 @@
 [
   {
+    "id": "1802",
+    "slug": "a-third-of-your-homepage-is-invisible-to-the-ai-sending-your",
+    "title": "A Third of Your Homepage Is Invisible to the AI Sending Your Best Buyers",
+    "summary": "Adobe says AI traffic converts 90% better than everything else. What AI can&#x2019;t read on your homepage&#x200A;&#x2014;&#x200A;and the 60-minute au",
+    "content": null,
+    "company": "Medium",
+    "category": "이커머스",
+    "date": "2026-12-18",
+    "tags": [
+      "Medium"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://medium.com/stack-pilot/a-third-of-your-homepage-is-invisible-to-the-ai-sending-your-best-buyers-60ad06576b2f?source=rss------ecommerce-5",
+    "sourceName": "Medium",
+    "sources": [
+      {
+        "url": "https://medium.com/stack-pilot/a-third-of-your-homepage-is-invisible-to-the-ai-sending-your-best-buyers-60ad06576b2f?source=rss------ecommerce-5",
+        "name": "Medium"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": null,
+    "type": "outlink",
+    "hidden": true
+  },
+  {
     "id": "1799",
     "slug": "your-ai-assistant-now-has-its-own-email-address",
     "title": "Your AI Assistant Now Has Its Own Email Address",
@@ -48173,5 +48199,35 @@
     "communityLinks": null,
     "draft": false,
     "id": "1796"
+  },
+  {
+    "title": "쏘카, iOS Live Activity 도입기 — 잠금 화면·Dynamic Island 실시간 정보 제공",
+    "summary": "쏘카 카셰어링모바일팀이 iOS의 Live Activity 기능을 도입한 경험을 공유했다. Live Activity는 잠금 화면과 Dynamic Island에서 사용자에게 실시간 정보를 전달하는 iOS 기능으로, 한 번 도착하고 끝나는 푸시 알림과 달리 지속적으로 정보를 표시할 수 있다. 이번 글은 기획부터 서버, 앱까지 모바일 개발자의 PE(Product Engineering) 활동 과정을 다루고 있다.",
+    "content": "## 주요 내용\n- 쏘카 카셰어링모바일팀 개발자가 Live Activity 도입 경험 공유\n- Live Activity는 iOS의 잠금 화면과 Dynamic Island에서 실시간 정보를 제공하는 기능\n- 기존 푸시 알림과 달리 지속적으로 정보를 유지·표시 가능\n- 기획, 서버, 앱 전반에 걸친 PE 활동 과정 소개\n\n## 의미\n쏘카가 카셰어링 서비스에 iOS Live Activity를 적용한 실제 도입 과정을 공개함으로써, 유사한 기능 도입을 검토하는 모바일 개발자들에게 실질적인 참고 사례가 될 수 있다.",
+    "company": "쏘카",
+    "category": "테크블로그",
+    "date": "2026-12-07",
+    "tags": [
+      "쏘카",
+      "Live Activity",
+      "iOS",
+      "Dynamic Island",
+      "모바일개발",
+      "카셰어링"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://tech.socar.kr/mobile/2026/12/08/interactive-live-activity",
+    "sourceName": "쏘카",
+    "sources": [
+      {
+        "url": "https://tech.socar.kr/mobile/2026/12/08/interactive-live-activity",
+        "name": "쏘카 — 쏘카의 Live Activity 도입기"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": null,
+    "slug": "-ios-live-activity",
+    "draft": false,
+    "id": "1801"
   }
 ]
