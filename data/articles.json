@@ -48467,5 +48467,63 @@
     "communityLinks": null,
     "draft": false,
     "id": "1804"
+  },
+  {
+    "title": "UX Collective — 루프 속 인간, GTA VI, 그리고 AI가 디자인하지 않는 것",
+    "summary": "이번 주 UX Collective 큐레이션은 AI 감독 과정에서 오히려 '인간'이 약한 고리가 될 수 있다는 문제를 중심으로 다룬다. AI의 속도와 편의성이 맹목적 신뢰를 유발한다는 점을 지적하며, GTA VI 사례를 통해 좋은 디자인의 본질은 AI 사용 여부가 아님을 강조한다.",
+    "content": "## 주요 내용\n- 'Human-in-the-loop'는 AI에 대한 인간 감독을 의미하지만, AI의 편의성으로 인해 인간이 오히려 약한 고리가 되고 있다는 지적\n- GTA VI 분석을 통해 좋은 디자인의 이유가 AI 활용 자체에 있지 않음을 논의\n- 게임화(gamification)와 AI에서 투명성의 중요성 강조\n- 디자이너가 세부 사항을 올바르게 구현하려면 자신만의 소규모 도구가 필요하다는 주장\n- 디자인 시스템, 브랜드 인프라, 마케팅 팩토리 등 다양한 이름으로 불리는 '디자인 팩토리' 개념 소개\n\n## 의미\nAI 도구의 확산 속에서 인간의 비판적 판단력과 디자인 고유의 가치를 재점검해야 한다는 메시지를 담고 있다.",
+    "company": "UX·디자인",
+    "category": "UX",
+    "date": "2026-12-21",
+    "tags": [
+      "UX디자인",
+      "AI감독",
+      "Human-in-the-loop",
+      "GTA VI",
+      "디자인시스템"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://uxdesign.cc/human-in-the-loop-gta-vi-your-idea-sucks-8583397916e3?source=rss----138adf9c44c---4",
+    "sourceName": "UX Collective",
+    "sources": [
+      {
+        "url": "https://uxdesign.cc/human-in-the-loop-gta-vi-your-idea-sucks-8583397916e3?source=rss----138adf9c44c---4",
+        "name": "UX Collective — Human in the loop, GTA VI, Your idea sucks"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": null,
+    "slug": "ux-collective-gta",
+    "draft": false,
+    "id": "1812"
+  },
+  {
+    "slug": "ai-news-20",
+    "title": "2027년 소셜미디어, 소비자는 더 인간적인 브랜드를 원한다",
+    "summary": "AI와 자동화가 심화되는 소셜미디어 환경에서 오히려 진정성 있는 인간적 상호작작이 차별화 요소로 부상하고 있다는 점이 주목할 만하다.",
+    "content": "## 큐레이션 노트\n\n향후 소셜미디어 마케팅의 성패가 기술력보다는 감정 연결과 신뢰 구축에 달려 있다는 통찰이다. 완전 자동화된 브랜드 커뮤니케이션이 보편화될수록 오히려 소비자들은 개인화된 감정 교감과 투명한 대화를 하는 브랜드에 더 큰 로열티를 느끼게 될 것으로 예상된다. 이는 단순히 고객 관계 관리(CRM) 차원을 넘어 브랜드 아이덴티티 자체의 재정의를 요구하는 신호이며, 콘텐츠 전략과 커뮤니티 운영 방식에 근본적인 변화를 가져올 가능성이 크다.",
+    "company": "AI·테크",
+    "category": "AI",
+    "date": "2026-12-22",
+    "tags": [
+      "소셜미디어",
+      "브랜드 마케팅",
+      "고객 관계",
+      "디지털 트렌드",
+      "2027년 전망",
+      "인간중심 마케팅"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://www.madtimes.co.kr/news/articleView.html?idxno=30152",
+    "sourceName": "매드타임스",
+    "sources": [
+      {
+        "url": "https://www.madtimes.co.kr/news/articleView.html?idxno=30152",
+        "name": "매드타임스 — 2027년 소셜미디어, 소비자는 더 인간적인 브랜드를 원한다"
+      }
+    ],
+    "communityLinks": null,
+    "draft": false,
+    "id": "1813"
   }
 ]
