@@ -1,5 +1,57 @@
 [
   {
+    "id": "1815",
+    "slug": "ai-marketing-automation-how-it-raises-retention-and-lifetime",
+    "title": "AI Marketing Automation: How It Raises Retention and Lifetime Value in 2027",
+    "summary": "AI marketing automation improves customer retention and lifetime value by predicting who is likely to buy again or drift away, then&#x2026;Continue re",
+    "content": null,
+    "company": "Medium",
+    "category": "이커머스",
+    "date": "2026-12-22",
+    "tags": [
+      "Medium"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://medium.com/@sushil_goel/ai-marketing-automation-customer-retention-lifetime-value-457c3aea87f1?source=rss------ecommerce-5",
+    "sourceName": "Medium",
+    "sources": [
+      {
+        "url": "https://medium.com/@sushil_goel/ai-marketing-automation-customer-retention-lifetime-value-457c3aea87f1?source=rss------ecommerce-5",
+        "name": "Medium"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": null,
+    "type": "outlink",
+    "hidden": true
+  },
+  {
+    "id": "1816",
+    "slug": "the-new-e-commerce-growth-stack-seo-geo-aeo-and-ai",
+    "title": "The New E-commerce Growth Stack: SEO, GEO, AEO, and AI",
+    "summary": "E-commerce discovery is changing. Customers are no longer relying only on Google searches to find products and brands.Continue reading on Medium »",
+    "content": null,
+    "company": "Medium",
+    "category": "이커머스",
+    "date": "2026-12-22",
+    "tags": [
+      "Medium"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://medium.com/@account_61339/the-new-e-commerce-growth-stack-seo-geo-aeo-and-ai-41e24c7c186b?source=rss------ecommerce-5",
+    "sourceName": "Medium",
+    "sources": [
+      {
+        "url": "https://medium.com/@account_61339/the-new-e-commerce-growth-stack-seo-geo-aeo-and-ai-41e24c7c186b?source=rss------ecommerce-5",
+        "name": "Medium"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": null,
+    "type": "outlink",
+    "hidden": true
+  },
+  {
     "id": "1811",
     "slug": "ai-seo-in-singapore-a-30-minute-test-to-see-if-chatgpt-knows",
     "title": "AI SEO in Singapore: A 30-Minute Test to See if ChatGPT Knows Your Business",
@@ -48525,5 +48577,34 @@
     "communityLinks": null,
     "draft": false,
     "id": "1813"
+  },
+  {
+    "title": "당근, 누구나 모니터를 만들 수 있는 데이터 모니터링 시스템 구축",
+    "summary": "당근 데이터 가치 창출팀은 데이터 품질 문제를 사람보다 시스템이 먼저 감지할 수 있도록 데이터 모니터링 시스템을 구축했다. 실제로 iOS 앱 신버전에서 발생한 행동 이벤트 누락이 12일간 발견되지 않은 사례를 계기로, 신뢰할 수 있는 데이터 환경 조성의 필요성을 인식했다. 나아가 AI 에이전트를 활용해 누구나 쉽게 모니터를 생성할 수 있는 구조를 마련했다.",
+    "content": "## 주요 내용\n- 지난해 9월 iOS 앱 신버전의 행동 이벤트가 12일간 누락됐으나, 파이프라인상 오류가 없어 초기에 아무도 인지하지 못함\n- 발견 당시 iOS 사용자 10명 중 3명이 이미 신버전을 사용 중이었으며, 다른 팀의 데이터 검증 과정에서 뒤늦게 확인됨\n- 데이터 품질은 사용 목적에 맞게 데이터를 신뢰할 수 있는 정도로 정의되며, 이를 'fitness for use'라고 부름\n- 당근 데이터 가치 창출팀은 이러한 문제를 시스템이 선제적으로 감지하는 모니터링 시스템을 구축\n- AI 에이전트를 접목해 누구나 쉽게 모니터를 생성할 수 있도록 구조를 개선\n\n## 의미\n데이터 파이프라인 오류 없이도 발생할 수 있는 데이터 누락 문제를 사람이 아닌 시스템이 먼저 탐지하는 체계를 갖춤으로써, 데이터 신뢰성 확보와 조직 전반의 데이터 품질 관리 효율화에 기여하는 사례로 볼 수 있다.",
+    "company": "당근",
+    "category": "테크블로그",
+    "date": "2026-12-22",
+    "tags": [
+      "데이터품질",
+      "데이터모니터링",
+      "당근",
+      "AI에이전트",
+      "데이터엔지니어링"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://medium.com/daangn/building-a-data-monitoring-system-where-anyone-can-create-monitors-3c5a65539c4a?source=rss----4505f82a2dbd---4",
+    "sourceName": "당근",
+    "sources": [
+      {
+        "url": "https://medium.com/daangn/building-a-data-monitoring-system-where-anyone-can-create-monitors-3c5a65539c4a?source=rss----4505f82a2dbd---4",
+        "name": "당근 — Building a Data Monitoring System Where Anyone Can Create Monitors"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": null,
+    "slug": "-data",
+    "draft": false,
+    "id": "1814"
   }
 ]
