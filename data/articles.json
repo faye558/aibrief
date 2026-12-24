@@ -1,5 +1,109 @@
 [
   {
+    "id": "1832",
+    "slug": "haru-160eog-geonui-ibenteureul-pilyohan-time-silsiganeuro-ev",
+    "title": "하루 160억 건의 이벤트를 필요한 팀에 실시간으로: Event Bus",
+    "summary": "하루 160억 건의 이벤트를 필요한 팀에 실시간으로: Event Bus",
+    "content": null,
+    "company": "당근",
+    "category": "블로그",
+    "date": "2026-12-24",
+    "tags": [
+      "당근"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://medium.com/daangn/%ED%95%98%EB%A3%A8-160%EC%96%B5-%EA%B1%B4%EC%9D%98-%EC%9D%B4%EB%B2%A4%ED%8A%B8%EB%A5%BC-%ED%95%84%EC%9A%94%ED%95%9C-%ED%8C%80%EC%97%90-%EC%8B%A4%EC%8B%9C%EA%B0%84%EC%9C%BC%EB%A1%9C-event-bus-56851bab985a?source=rss----4505f82a2dbd---4",
+    "sourceName": "당근 Medium",
+    "sources": [
+      {
+        "url": "https://medium.com/daangn/%ED%95%98%EB%A3%A8-160%EC%96%B5-%EA%B1%B4%EC%9D%98-%EC%9D%B4%EB%B2%A4%ED%8A%B8%EB%A5%BC-%ED%95%84%EC%9A%94%ED%95%9C-%ED%8C%80%EC%97%90-%EC%8B%A4%EC%8B%9C%EA%B0%84%EC%9C%BC%EB%A1%9C-event-bus-56851bab985a?source=rss----4505f82a2dbd---4",
+        "name": "당근 Medium"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": null,
+    "type": "outlink",
+    "hidden": true
+  },
+  {
+    "id": "1833",
+    "slug": "how-to-make-pdf-invoices-and-packing-slips-in-woocommerce-fo",
+    "title": "How to make PDF invoices and packing slips in WooCommerce for free",
+    "summary": "WooCommerce takes the order and sends an email, but it does not give you an invoice file. Many store owners end up copying order details&#x2026;Contin",
+    "content": null,
+    "company": "Medium",
+    "category": "이커머스",
+    "date": "2026-12-24",
+    "tags": [
+      "Medium"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://medium.com/@appglut/how-to-make-pdf-invoices-and-packing-slips-in-woocommerce-for-free-7f89c350fceb?source=rss------ecommerce-5",
+    "sourceName": "Medium",
+    "sources": [
+      {
+        "url": "https://medium.com/@appglut/how-to-make-pdf-invoices-and-packing-slips-in-woocommerce-for-free-7f89c350fceb?source=rss------ecommerce-5",
+        "name": "Medium"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": null,
+    "type": "outlink",
+    "hidden": true
+  },
+  {
+    "id": "1834",
+    "slug": "an-ai-trained-on-ebay-haggling-learned-to-give-less-on-its-f",
+    "title": "An AI Trained on eBay Haggling Learned to Give Less on Its First Counteroffer",
+    "summary": "A new paper says AI out-negotiates people on eBay. The part that holds up better is about when sellers give ground.Continue reading on Medium »",
+    "content": null,
+    "company": "Medium",
+    "category": "이커머스",
+    "date": "2026-12-24",
+    "tags": [
+      "Medium"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://medium.com/@abhigyanbafna/an-ai-trained-on-ebay-haggling-learned-to-give-less-on-its-first-counteroffer-1dd380a04684?source=rss------ecommerce-5",
+    "sourceName": "Medium",
+    "sources": [
+      {
+        "url": "https://medium.com/@abhigyanbafna/an-ai-trained-on-ebay-haggling-learned-to-give-less-on-its-first-counteroffer-1dd380a04684?source=rss------ecommerce-5",
+        "name": "Medium"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": null,
+    "type": "outlink",
+    "hidden": true
+  },
+  {
+    "id": "1835",
+    "slug": "a-75-free-shipping-threshold-keeps-3018-a-month-6571-is-the",
+    "title": "A $75 free-shipping threshold keeps $3,018 a month: $65.71 is the break-even line",
+    "summary": "A $62 AOV store, $7.95 shipping fee: a $75 threshold adds $23 to 25% of paid orders and returns $3,018 a month (+2.9%). Break-even $65.71.Continue rea",
+    "content": null,
+    "company": "Medium",
+    "category": "이커머스",
+    "date": "2026-12-24",
+    "tags": [
+      "Medium"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://medium.com/@bgbg0606/a-75-free-shipping-threshold-keeps-3-018-a-month-65-71-is-the-break-even-line-8a92cee5f524?source=rss------ecommerce-5",
+    "sourceName": "Medium",
+    "sources": [
+      {
+        "url": "https://medium.com/@bgbg0606/a-75-free-shipping-threshold-keeps-3-018-a-month-65-71-is-the-break-even-line-8a92cee5f524?source=rss------ecommerce-5",
+        "name": "Medium"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": null,
+    "type": "outlink",
+    "hidden": true
+  },
+  {
     "id": "1824",
     "slug": "ai-seo-for-ecommerce-stores-in-australia-how-to-get-recommen",
     "title": "AI SEO for Ecommerce Stores in Australia: How to Get Recommended by ChatGPT",
@@ -48916,5 +49020,147 @@
     "slug": "openai-eightco-holdings",
     "draft": false,
     "id": "1823"
+  },
+  {
+    "title": "AI가 디자이너의 역할을 재정의한 한 해 — 2026년 디자인 업계 돌아보기",
+    "summary": "2026년은 AI 도구의 확산으로 디자이너들이 자신의 역할과 직업적 정체성을 근본적으로 재고한 한 해였다. UX Collective의 기고문은 Spotify Wrapped에 빗대어, 수천 개의 화면 생성과 수십 개의 AI 툴 실험 속에서 디자이너들이 '앞으로도 디자이너가 필요할까'라는 질문을 반복했다고 돌아본다. 필자는 약 10년간의 디자인 경력을 통해 정적 인터페이스에서 디자인 시스템, 공유 캔버스 협업으로 이어진 업계 변화를 목격해왔다고 밝혔다.",
+    "content": "## 주요 내용\n- AI 도구 확산으로 디자이너들이 직업적 정체성과 미래 역할에 대해 의문을 품게 된 한 해\n- Spotify Wrapped 형식에 빗대어, 디자이너들이 수천 개의 화면 생성, 수십 개의 AI 툴 실험, 커리어 고민을 반복했음을 묘사\n- 필자는 약 10년간 정적 인터페이스 → 디자인 시스템 → 공유 캔버스 협업 등 업계의 여러 전환을 직접 경험\n- AI 시대에 '디자이너가 실제로 하는 일'에 대한 재정의 필요성이 업계 전반의 화두로 부상\n- 변화하는 채용 시장, 크래프트(craft)의 예상치 못한 귀환, 지능형 인터페이스 등이 주요 흐름으로 언급됨\n\n## 의미\n2026년은 AI가 디자인 프로세스 전반에 깊숙이 침투하면서, 디자이너의 본질적 역할과 가치가 무엇인지를 업계 스스로 재정립해야 하는 변곡점이 된 해로 평가된다.",
+    "company": "Canva",
+    "category": "디자인툴",
+    "date": "2026-12-23",
+    "tags": [
+      "AI디자인",
+      "UX",
+      "디자이너역할",
+      "디자인트렌드",
+      "2026년디자인"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://uxdesign.cc/design-wrapped-2026-the-year-ai-made-us-rethink-what-designers-actually-do-90dae56edefe?source=rss----138adf9c44c---4",
+    "sourceName": "UX Collective",
+    "sources": [
+      {
+        "url": "https://uxdesign.cc/design-wrapped-2026-the-year-ai-made-us-rethink-what-designers-actually-do-90dae56edefe?source=rss----138adf9c44c---4",
+        "name": "UX Collective — The year AI made us rethink what designers actually do"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": [
+      {
+        "name": "Reddit r/canva",
+        "url": "https://www.reddit.com/r/canva/new/"
+      },
+      {
+        "name": "Reddit r/graphic_design",
+        "url": "https://www.reddit.com/r/graphic_design/new/"
+      },
+      {
+        "name": "클리앙 검색: 캔바",
+        "url": "https://www.clien.net/service/search?q=%EC%BA%94%EB%B0%94&sort=latest"
+      }
+    ],
+    "slug": "canva-design",
+    "draft": false,
+    "id": "1828"
+  },
+  {
+    "title": "CCSC테크놀로지, 2026년 9월 30일 종료 반기 재무실적 발표",
+    "summary": "원문에 구체적인 재무 수치 및 세부 실적 내용이 제공되지 않아 추가적인 요약은 원문 범위 내로 제한된다.",
+    "content": "## 주요 내용\n- CCSC테크놀로지 인터내셔널 홀딩스(나스닥: CCTG)가 2026년 9월 30일 종료 반기 재무실적을 발표\n- 동사는 홍콩 기반 기업으로 커넥터, 케이블, 와이어 하네스 등 인터커넥트 제품 사업을 영위\n- 발표일은 2026년 12월 23일\n\n## 의미\n원문에 제공된 정보가 제한적으로, 동사가 정기적인 반기 실적 공시 의무를 이행했음을 확인할 수 있다.",
+    "company": "AI·테크",
+    "category": "AI",
+    "date": "2026-12-23",
+    "tags": [
+      "CCSC테크놀로지",
+      "CCTG",
+      "나스닥",
+      "인터커넥트",
+      "반기실적"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://www.prnewswire.com/news-releases/ccsc-technology-international-holdings-limited-reports-financial-results-for-the-six-months-ended-september-30-2026-302974298.html",
+    "sourceName": "PR Newswire Tech",
+    "sources": [
+      {
+        "url": "https://www.prnewswire.com/news-releases/ccsc-technology-international-holdings-limited-reports-financial-results-for-the-six-months-ended-september-30-2026-302974298.html",
+        "name": "PR Newswire Tech — CCSC Technology International Holdings Limited Reports Financial Results for the Six Months Ended September 30, 2026"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": null,
+    "slug": "ai-ccsc-announce",
+    "draft": false,
+    "id": "1829"
+  },
+  {
+    "title": "Eightco Holdings, OpenAI의 급속한 AI 발전과 2,120억 달러 R&D 투자 계획 조명",
+    "summary": "ARK 추정에 따르면 ChatGPT는 주간 활성 사용자 14억 명을 달성했으며, OpenAI는 인공지능·자동화·차세대 개발 분야에서 빠르게 진전을 이루고 있다. Eightco Holdings는 일부 주요 비공개 기업에 대한 간접적 투자 노출을 제공하고 있다.",
+    "content": "## 주요 내용\n- ARK 추정 기준 ChatGPT 주간 활성 사용자 수 14억 명 달성\n- OpenAI, AI·자동화·차세대 기술 개발 분야에서 빠른 진전\n- OpenAI의 R&D 투자 규모 2,120억 달러 예정\n- Eightco Holdings, 주요 비공개 기업에 대한 간접적 투자 노출 기회 제공\n\n## 의미\nOpenAI의 급속한 성장과 대규모 R&D 투자 계획은 AI 산업 전반의 확대를 보여주며, Eightco Holdings는 이러한 비공개 기업에 간접적으로 접근할 수 있는 투자 수단으로서의 역할을 부각하고 있다.",
+    "company": "OpenAI",
+    "category": "AI",
+    "date": "2026-12-23",
+    "tags": [
+      "OpenAI",
+      "ChatGPT",
+      "AI투자",
+      "R&D",
+      "Eightco Holdings"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://www.prnewswire.com/news-releases/eightco-holdings-souligne-les-progres-rapides-dopenai-en-matiere-dia-son-adoption-croissante-partout-dans-le-monde-et-ses-investissements-prevus-en-rd-de-212-milliards-de-dollars-302974546.html",
+    "sourceName": "PR Newswire Tech",
+    "sources": [
+      {
+        "url": "https://www.prnewswire.com/news-releases/eightco-holdings-souligne-les-progres-rapides-dopenai-en-matiere-dia-son-adoption-croissante-partout-dans-le-monde-et-ses-investissements-prevus-en-rd-de-212-milliards-de-dollars-302974546.html",
+        "name": "PR Newswire Tech — Eightco Holdings souligne les progrès rapides d'OpenAI en matière d'IA, son adoption croissante partout dans le monde et ses investissements prévus en R&D de 212 milliards de dollars"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": [
+      {
+        "name": "Reddit r/ChatGPT",
+        "url": "https://www.reddit.com/r/ChatGPT/new/"
+      },
+      {
+        "name": "Reddit r/OpenAI",
+        "url": "https://www.reddit.com/r/OpenAI/new/"
+      },
+      {
+        "name": "클리앙 검색: ChatGPT",
+        "url": "https://www.clien.net/service/search?q=ChatGPT&sort=latest"
+      }
+    ],
+    "slug": "openai-eightco-holdings-2",
+    "draft": false,
+    "id": "1830"
+  },
+  {
+    "title": "토스, 메일 첨부 서류를 업무 시스템으로 안전하게 이전하는 방법 공개",
+    "summary": "토스는 메일 첨부 파일을 직접 내려받아 업무 시스템에 올리던 방식을 '내보내기' 버튼 한 번으로 대체했다. 외부에서 수신한 파일은 PDF로 변환해 업로드하고, 메일과 첨부 파일에 포함된 개인정보는 암호화하거나 가려서 보관한다.",
+    "content": "## 주요 내용\n- 메일 첨부 파일을 수동으로 내려받아 업무 시스템에 재업로드하던 절차를 '내보내기' 버튼 한 번으로 단순화\n- 외부에서 수신한 파일은 PDF로 변환한 후 업로드\n- 메일 본문 및 첨부 파일에 포함된 개인정보는 암호화 또는 마스킹 처리 후 보관\n\n## 의미\n반복적인 수작업을 줄이면서도 개인정보 보호 절차를 함께 적용해, 업무 효율과 보안을 동시에 개선한 사례다.",
+    "company": "토스",
+    "category": "테크블로그",
+    "date": "2026-12-24",
+    "tags": [
+      "토스",
+      "페이퍼제로",
+      "업무자동화",
+      "개인정보보호",
+      "문서관리"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://toss.tech/article/paper-zero-5",
+    "sourceName": "토스",
+    "sources": [
+      {
+        "url": "https://toss.tech/article/paper-zero-5",
+        "name": "토스 — 페이퍼 제로 #5: 메일로 온 서류를 업무 시스템까지 안전하게 옮기는 방법"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": null,
+    "slug": "-release-3",
+    "draft": false,
+    "id": "1831"
   }
 ]
