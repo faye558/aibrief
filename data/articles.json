@@ -1,5 +1,57 @@
 [
   {
+    "id": "1838",
+    "slug": "6-hidden-layers-of-ai-ai-is-not-magic",
+    "title": "6 Hidden Layers of AI — AI Is Not Magic",
+    "summary": "When people see ChatGPT write an email, generate an image, or answer a difficult question in seconds, it can look like magic. It is not&#x2026;Continu",
+    "content": null,
+    "company": "Medium",
+    "category": "이커머스",
+    "date": "2026-12-24",
+    "tags": [
+      "Medium"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://medium.com/@fazalwahabai/6-hidden-layers-of-ai-ai-is-not-magic-602080bacf12?source=rss------ecommerce-5",
+    "sourceName": "Medium",
+    "sources": [
+      {
+        "url": "https://medium.com/@fazalwahabai/6-hidden-layers-of-ai-ai-is-not-magic-602080bacf12?source=rss------ecommerce-5",
+        "name": "Medium"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": null,
+    "type": "outlink",
+    "hidden": true
+  },
+  {
+    "id": "1839",
+    "slug": "the-day-after-black-friday-85-of-ai-answers-did-not-say-it-w",
+    "title": "The Day After Black Friday, 85% of AI Answers Did Not Say It Was Over",
+    "summary": "On Nov. 28, 1,846 of 2,160 AI answers to Black Friday shopping questions did not say the day or a deal had ended.Continue reading on Medium »",
+    "content": null,
+    "company": "Medium",
+    "category": "이커머스",
+    "date": "2026-12-24",
+    "tags": [
+      "Medium"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://medium.com/@llmtel/the-day-after-black-friday-85-of-ai-answers-did-not-say-it-was-over-fe4e40b3048b?source=rss------ecommerce-5",
+    "sourceName": "Medium",
+    "sources": [
+      {
+        "url": "https://medium.com/@llmtel/the-day-after-black-friday-85-of-ai-answers-did-not-say-it-was-over-fe4e40b3048b?source=rss------ecommerce-5",
+        "name": "Medium"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": null,
+    "type": "outlink",
+    "hidden": true
+  },
+  {
     "id": "1832",
     "slug": "haru-160eog-geonui-ibenteureul-pilyohan-time-silsiganeuro-ev",
     "title": "하루 160억 건의 이벤트를 필요한 팀에 실시간으로: Event Bus",
@@ -49162,5 +49214,65 @@
     "slug": "-release-3",
     "draft": false,
     "id": "1831"
+  },
+  {
+    "title": "당근, 하루 5만 건 Spark 애플리케이션 모니터링·최적화 방법 공개",
+    "summary": "당근의 데이터 가치 창출팀은 Apache Spark 기반 DT(Data Transfer) 플랫폼을 통해 하루 5만 건 이상의 Spark 애플리케이션을 운영하며 데이터를 BigQuery로 이전하고 있다. 한 애플리케이션이 20개의 익스큐터를 가동하면서도 단일 태스크만 실행해 전체 코어 타임의 4%만 활용하는 비효율 사례를 발견한 것이 계기가 됐다. 이를 통해 Spark 실행 이력을 분석해 모니터링 시스템을 구축하고 개선 작업을 진행했다.",
+    "content": "## 주요 내용\n- 당근 데이터 가치 창출팀이 Apache Spark 기반 DT 플랫폼을 개발·운영 중이며, 각종 서비스 데이터를 BigQuery로 이전하는 역할을 담당\n- 현재 프로덕션 및 테스트 환경에서 400개 이상의 파이프라인을 관리하며 하루 5만 건 이상의 Spark 애플리케이션 실행\n- 20개의 익스큐터를 할당받았음에도 단일 태스크만 실행해 전체 코어 타임의 4%만 사용한 애플리케이션 사례를 발견\n- 데이터가 BigQuery에 도착했는지 여부만 확인했다면 해당 리소스 낭비를 인지하지 못했을 것이라고 언급\n- 이 문제를 계기로 Spark 실행 이력을 분석하고 모니터링 시스템 구축 및 개선 작업 착수\n\n## 의미\n단순한 데이터 전송 성공 여부를 넘어 리소스 효율성까지 추적하는 모니터링 체계의 필요성을 실제 사례로 제시했으며, 대규모 Spark 운영 환경에서의 최적화 접근 방식을 공유했다는 점에서 의의가 있다.",
+    "company": "당근",
+    "category": "테크블로그",
+    "date": "2026-12-24",
+    "tags": [
+      "당근",
+      "Apache Spark",
+      "데이터 플랫폼",
+      "BigQuery",
+      "리소스 최적화",
+      "모니터링"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://medium.com/daangn/how-we-monitor-and-optimize-50-000-spark-applications-a-day-8d8cce79f2e7?source=rss----4505f82a2dbd---4",
+    "sourceName": "당근",
+    "sources": [
+      {
+        "url": "https://medium.com/daangn/how-we-monitor-and-optimize-50-000-spark-applications-a-day-8d8cce79f2e7?source=rss----4505f82a2dbd---4",
+        "name": "당근 — How We Monitor and Optimize 50,000 Spark Applications a Day"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": null,
+    "slug": "-spark-release",
+    "draft": false,
+    "id": "1836"
+  },
+  {
+    "title": "당근 — 하루 5만 개 Spark 애플리케이션 관측·최적화 사례",
+    "summary": "당근 데이터가치화팀은 BigQuery로 데이터를 전송하는 DT Platform에서 하루 5만 개 이상의 Spark 애플리케이션을 운영하던 중, executor 20개가 할당된 애플리케이션에서 실제 task는 1개만 실행되고 코어 활용률이 4%에 불과한 문제를 발견했다. 이를 계기로 전체 Spark 애플리케이션의 리소스 효율을 지속적으로 관측하고 개선하기 위한 방안을 모색했다.",
+    "content": "## 주요 내용\n- DT Platform은 Apache Spark를 데이터 전송 엔진으로 사용하며, 현재 400개 이상의 파이프라인을 운영 중\n- 데이터 전송의 기본 단위는 'stream'으로, 테이블·컬렉션 등 개별 대상마다 Spark 애플리케이션을 별도로 실행\n- 기존에는 하나의 Spark 애플리케이션이 DB 전체를 처리했으나, DT Platform 이관 후 테이블마다 개별 애플리케이션을 실행하는 방식으로 세분화\n- 올해 하반기 MySQL·PostgreSQL 외에 S3·MongoDB 지원을 추가하고 기존 Spark 작업도 DT Platform으로 이관\n- executor 20개 할당에 task 1개만 실행, 코어 활용률 4%라는 비효율 사례를 발견하며 리소스 낭비 문제 인식\n- 원천 DB 읽기 전용 인스턴스를 다른 서버와 공유하는 경우가 있어, 리소스 설정 시 다른 서버에 미치는 영향도 고려 필요\n\n## 의미\n실행 단위를 테이블 수준으로 세분화하면서 리소스를 개별 최적화할 수 있게 됐지만, 동시에 대규모 Spark 애플리케이션의 리소스 낭비를 체계적으로 관측·개선해야 하는 과제가 생겼음을 보여주는 사례다.",
+    "company": "당근",
+    "category": "테크블로그",
+    "date": "2026-12-24",
+    "tags": [
+      "당근",
+      "Apache Spark",
+      "데이터엔지니어링",
+      "DT Platform",
+      "BigQuery",
+      "리소스최적화"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://medium.com/daangn/%ED%95%98%EB%A3%A8-5%EB%A7%8C-%EA%B0%9C%EC%9D%98-spark-%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98%EC%9D%84-%EA%B4%80%EC%B8%A1%ED%95%98%EA%B3%A0-%EC%B5%9C%EC%A0%81%ED%99%94%ED%95%98%EA%B8%B0-16ecf72037a4?source=rss----4505f82a2dbd---4",
+    "sourceName": "당근",
+    "sources": [
+      {
+        "url": "https://medium.com/daangn/%ED%95%98%EB%A3%A8-5%EB%A7%8C-%EA%B0%9C%EC%9D%98-spark-%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98%EC%9D%84-%EA%B4%80%EC%B8%A1%ED%95%98%EA%B3%A0-%EC%B5%9C%EC%A0%81%ED%99%94%ED%95%98%EA%B8%B0-16ecf72037a4?source=rss----4505f82a2dbd---4",
+        "name": "당근 — 하루 5만 개의 Spark 애플리케이션을 관측하고 최적화하기"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": null,
+    "slug": "-spark",
+    "draft": false,
+    "id": "1837"
   }
 ]
