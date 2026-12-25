@@ -1,5 +1,83 @@
 [
   {
+    "id": "1844",
+    "slug": "demo-asset-1-a-complete-ai-intake-call-start-to-finish-an-an",
+    "title": "Demo Asset #1: A Complete AI Intake Call, Start to Finish — An Annotated Walkthrough",
+    "summary": "This is an illustrative walkthrough, not a real client call. No real client transcript is used here. It shows what a good AI intake demo&#x2026;Contin",
+    "content": null,
+    "company": "Medium",
+    "category": "이커머스",
+    "date": "2026-12-25",
+    "tags": [
+      "Medium"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://medium.com/engine-newity/demo-asset-1-a-complete-ai-intake-call-start-to-finish-an-annotated-walkthrough-247963bd2387?source=rss------small_business-5",
+    "sourceName": "Medium",
+    "sources": [
+      {
+        "url": "https://medium.com/engine-newity/demo-asset-1-a-complete-ai-intake-call-start-to-finish-an-annotated-walkthrough-247963bd2387?source=rss------small_business-5",
+        "name": "Medium"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": null,
+    "type": "outlink",
+    "hidden": true
+  },
+  {
+    "id": "1845",
+    "slug": "chatgpt-has-12-billion-weekly-users-openai-explains-what-dec",
+    "title": "ChatGPT Has 1.2 Billion Weekly Users. OpenAI Explains What Decides Whether They See Your Website",
+    "summary": "OpenAI now has a help page that explains how ChatGPT search ranks websites. For your business, it is a plain checklist for getting your&#x2026;Continu",
+    "content": null,
+    "company": "Medium",
+    "category": "이커머스",
+    "date": "2026-12-25",
+    "tags": [
+      "Medium"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://malaikayasmeen.medium.com/chatgpt-has-1-2-billion-weekly-users-openai-explains-what-decides-whether-they-see-your-website-87c960031ad7?source=rss------small_business-5",
+    "sourceName": "Medium",
+    "sources": [
+      {
+        "url": "https://malaikayasmeen.medium.com/chatgpt-has-1-2-billion-weekly-users-openai-explains-what-decides-whether-they-see-your-website-87c960031ad7?source=rss------small_business-5",
+        "name": "Medium"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": null,
+    "type": "outlink",
+    "hidden": true
+  },
+  {
+    "id": "1846",
+    "slug": "german-watchdog-answers-12-questions-on-ai-agents-and-gdpr",
+    "title": "German Watchdog Answers 12 Questions on AI Agents and GDPR",
+    "summary": "Your company stays responsible, even when the agent picks its own steps.Continue reading on Medium »",
+    "content": null,
+    "company": "Medium",
+    "category": "이커머스",
+    "date": "2026-12-25",
+    "tags": [
+      "Medium"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://medium.com/@mark.steier99/german-watchdog-answers-12-questions-on-ai-agents-and-gdpr-233722dbb38e?source=rss------ecommerce-5",
+    "sourceName": "Medium",
+    "sources": [
+      {
+        "url": "https://medium.com/@mark.steier99/german-watchdog-answers-12-questions-on-ai-agents-and-gdpr-233722dbb38e?source=rss------ecommerce-5",
+        "name": "Medium"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": null,
+    "type": "outlink",
+    "hidden": true
+  },
+  {
     "id": "1841",
     "slug": "zoho-rebuilt-campaigns-for-the-ai-agent-era-nov-2026-native",
     "title": "Zoho Rebuilt Campaigns for the AI Agent Era (Nov 2026): Native WhatsApp, MCP Workflows, and the…",
