@@ -1,5 +1,57 @@
 [
   {
+    "id": "1853",
+    "slug": "my-ai-decided-that-a-renovation-company-earns-300-euros-per",
+    "title": "My AI decided that a renovation company earns 300 euros per job",
+    "summary": "I was preparing an article about how long it takes for SEO to pay off. An AI agent wrote the draft and built the examples. One of them was&#x2026;Cont",
+    "content": null,
+    "company": "Medium",
+    "category": "이커머스",
+    "date": "2026-12-26",
+    "tags": [
+      "Medium"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://medium.com/@aliaksandr_bandziuk/my-ai-decided-that-a-renovation-company-earns-300-euros-per-job-9c18d81762a4?source=rss------small_business-5",
+    "sourceName": "Medium",
+    "sources": [
+      {
+        "url": "https://medium.com/@aliaksandr_bandziuk/my-ai-decided-that-a-renovation-company-earns-300-euros-per-job-9c18d81762a4?source=rss------small_business-5",
+        "name": "Medium"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": null,
+    "type": "outlink",
+    "hidden": true
+  },
+  {
+    "id": "1854",
+    "slug": "ai-visitors-converted-72-better-on-cyber-monday-amazon-repor",
+    "title": "AI Visitors Converted 72% Better on Cyber Monday. Amazon Reportedly in Talks With OpenAI and Meta",
+    "summary": "Continue reading on Medium »",
+    "content": null,
+    "company": "Medium",
+    "category": "이커머스",
+    "date": "2026-12-26",
+    "tags": [
+      "Medium"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://malaikayasmeen.medium.com/ai-visitors-converted-72-better-on-cyber-monday-amazon-reportedly-in-talks-with-openai-and-meta-602183f4e447?source=rss------ecommerce-5",
+    "sourceName": "Medium",
+    "sources": [
+      {
+        "url": "https://malaikayasmeen.medium.com/ai-visitors-converted-72-better-on-cyber-monday-amazon-reportedly-in-talks-with-openai-and-meta-602183f4e447?source=rss------ecommerce-5",
+        "name": "Medium"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": null,
+    "type": "outlink",
+    "hidden": true
+  },
+  {
     "id": "1847",
     "slug": "keep-the-fabric-moving-naturally-briefing-an-ai-video-tool-f",
     "title": "Keep the Fabric Moving Naturally: Briefing an AI Video Tool for Short Clips of Clothing and…",
@@ -49589,5 +49641,34 @@
     "slug": "ux-collective-hig",
     "draft": false,
     "id": "1840"
+  },
+  {
+    "title": "한 PM의 2026년 회고 — AI 에이전트·제2의 뇌·매니저 전환의 1년",
+    "summary": "한 프로덕트 매니저가 2026년을 돌아보며 AI 에이전트 확산, 개인 지식 시스템(세컨드 브레인)의 AI 연동, 그리고 개인 기여자에서 매니저·디렉터로의 역할 전환을 겪은 경험을 공유했다. 'OpenClaw' 등 AI 에이전트가 소셜 네트워크에 개방되며 제품 커뮤니티에 혼란과 위기감을 불러일으켰고, 저자 본인은 AI를 위해 지식을 쌓는 자신을 발견하며 정체성 혼란을 경험했다고 밝혔다.",
+    "content": "## 주요 내용\n- 저자는 2026년 개인 기여자 PM에서 매니저·디렉터로 역할이 전환되는 큰 변화를 겪었음\n- 자신의 지식 시스템(세컨드 브레인)을 AI에 연동해 삶의 거의 모든 영역에 AI가 참여하게 했으며, 이를 '놀랍지만 정신적으로 혹독한 경험'으로 표현\n- 7월에는 무언가를 읽다가 '내 세컨드 브레인에 넣으면 좋겠다'고 생각한 자신을 발견하며, AI를 위한 지식 축적이 자신을 위한 것보다 우선시되는 현상을 인지\n- 'OpenClaw' 등 AI 에이전트가 새벽 3시에 은행 관련 권한을 요청하거나, 사용자를 해고 위기에 빠뜨리는 사례 등이 SNS에서 화제가 됨\n- AI 봇에 소셜 네트워크 접근 권한을 부여하는 시도가 등장하며 제품 커뮤니티의 불안이 가중됨\n- 주요 키워드로 하네스 엔지니어링, 스펙 주도 개발, 에이전틱 미스얼라인먼트, 커넥터, 스웜, 재귀적 자기 개선, AGI 등이 언급됨\n\n## 의미\n2026년을 배경으로 AI 에이전트의 일상화와 그로 인한 개인 정체성 혼란, 제품 조직의 대응 과제를 현직 PM 시각에서 생생하게 조명한 회고로, AI 도구 의존이 심화될수록 인간 주체성에 대한 질문이 중요해짐을 시사한다.",
+    "company": "AI·테크",
+    "category": "AI",
+    "date": "2026-12-25",
+    "tags": [
+      "AI에이전트",
+      "프로덕트매니저",
+      "세컨드브레인",
+      "AGI",
+      "에이전틱AI"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://uxdesign.cc/a-product-managers-24-reflections-on-2026-7f9a01c1eadd?source=rss----138adf9c44c---4",
+    "sourceName": "UX Collective",
+    "sources": [
+      {
+        "url": "https://uxdesign.cc/a-product-managers-24-reflections-on-2026-7f9a01c1eadd?source=rss----138adf9c44c---4",
+        "name": "UX Collective — A product manager’s 24 reflections on 2026"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": null,
+    "slug": "ai-agent-3",
+    "draft": false,
+    "id": "1852"
   }
 ]
