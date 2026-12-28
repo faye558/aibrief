@@ -1,5 +1,57 @@
 [
   {
+    "id": "1856",
+    "slug": "uteko-8gi-choejonghoego-kkumkkudeon-eoreuni-doeeossnayo",
+    "title": "[우테코 8기 최종회고] 꿈꾸던 어른이 되었나요?",
+    "summary": "[우테코 8기 최종회고] 꿈꾸던 어른이 되었나요?",
+    "content": null,
+    "company": "velog",
+    "category": "블로그",
+    "date": "2026-12-28",
+    "tags": [
+      "velog"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://velog.io/@giyoul/Did-you-become-the-adult-you-dreamed-of",
+    "sourceName": "달리는 개발자 (giyoul)",
+    "sources": [
+      {
+        "url": "https://velog.io/@giyoul/Did-you-become-the-adult-you-dreamed-of",
+        "name": "달리는 개발자 (giyoul)"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": null,
+    "type": "outlink",
+    "hidden": true
+  },
+  {
+    "id": "1857",
+    "slug": "inganjineung-ai-sidae-urineun-mueoseul-deo-alaya-halkka",
+    "title": "인간지능, AI 시대 우리는 무엇을 더 알아야 할까?",
+    "summary": "인간지능, AI 시대 우리는 무엇을 더 알아야 할까?",
+    "content": null,
+    "company": "velog",
+    "category": "블로그",
+    "date": "2026-12-28",
+    "tags": [
+      "velog"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://velog.io/@teo/human-intelligence",
+    "sourceName": "teo의 블로그",
+    "sources": [
+      {
+        "url": "https://velog.io/@teo/human-intelligence",
+        "name": "teo의 블로그"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": null,
+    "type": "outlink",
+    "hidden": true
+  },
+  {
     "id": "1853",
     "slug": "my-ai-decided-that-a-renovation-company-earns-300-euros-per",
     "title": "My AI decided that a renovation company earns 300 euros per job",
@@ -49670,5 +49722,45 @@
     "slug": "ai-agent-3",
     "draft": false,
     "id": "1852"
+  },
+  {
+    "title": "Adobe, AI 남발로 크리에이터 반발 샀지만 드디어 원하는 기능 내놨다",
+    "summary": "Adobe는 한 해 동안 모든 제품에 AI를 무분별하게 적용해 크리에이터들의 불만을 샀다. 그러나 최근 사람들이 실제로 원하던 기능을 선보이며 긍정적인 평가를 받고 있다.",
+    "content": "## 주요 내용\n- Adobe는 올 한 해 모든 곳에 AI를 억지로 집어넣으며 크리에이터들의 반발을 샀음\n- 결국 사용자들이 실제로 원하는 기능을 제공하며 반전을 맞이함\n\n## 의미\n무분별한 AI 통합에 지쳐 있던 크리에이터들에게 Adobe가 실질적으로 필요한 기능으로 신뢰를 회복할 수 있는 계기를 마련했다는 점에서 의미가 있다.",
+    "company": "Adobe",
+    "category": "디자인툴",
+    "date": "2026-12-26",
+    "tags": [
+      "Adobe",
+      "AI",
+      "크리에이티브"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://www.creativebloq.com/features/adobe-spent-the-year-upsetting-creatives-but-finally-i-think-theyve-got-it-right",
+    "sourceName": "Creative Bloq",
+    "sources": [
+      {
+        "url": "https://www.creativebloq.com/features/adobe-spent-the-year-upsetting-creatives-but-finally-i-think-theyve-got-it-right",
+        "name": "Creative Bloq —  Adobe spent the year upsetting creatives... but finally I think they've got it right "
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": [
+      {
+        "name": "Reddit r/adobe",
+        "url": "https://www.reddit.com/r/adobe/new/"
+      },
+      {
+        "name": "Reddit r/graphic_design",
+        "url": "https://www.reddit.com/r/graphic_design/new/"
+      },
+      {
+        "name": "클리앙 검색: 어도비",
+        "url": "https://www.clien.net/service/search?q=%EC%96%B4%EB%8F%84%EB%B9%84&sort=latest"
+      }
+    ],
+    "slug": "adobe-feature",
+    "draft": false,
+    "id": "1855"
   }
 ]
