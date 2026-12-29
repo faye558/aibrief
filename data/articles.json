@@ -50034,5 +50034,164 @@
     "slug": "-rotate-expand",
     "draft": false,
     "id": "1866"
+  },
+  {
+    "title": "산돌, 창립 42주년 기념 운동회·VIP 굿즈 'Sandoll BIRTHDAY' 제작",
+    "summary": "산돌은 11월 1일 창립기념일을 맞아 피플투게더팀 주관의 가을 운동회와 브랜드디자인팀이 기획한 VIP용 굿즈 'Sandoll BIRTHDAY'를 동시에 진행했다. VIP 굿즈는 한국의 전통적인 기념 수건에서 착안한 아이템으로, 소리잔 세트·구떼 키트 등의 후보를 제치고 최종 선정됐다. 두 팀은 각각 내부 구성원과 외부 VIP를 대상으로 창립기념일의 의미를 서로 다른 방식으로 표현했다.",
+    "content": "## 주요 내용\n- 산돌 창립기념일(11월 1일)을 맞아 피플투게더팀은 구성원 대상 가을 운동회를 기획·운영\n- 브랜드디자인팀은 VIP 대상 창립기념 굿즈 'Sandoll BIRTHDAY'를 제작\n- 굿즈 후보로 하이파이브 제스처 소리잔 세트, 편지와 차를 즐기는 구떼 키트 등이 검토됐으나, 한국적 기념 수건 콘셉트가 최종 채택됨\n- 올해 초 웰컴 굿즈로는 '내가 좋아하는 한 글 2' 수상작을 담은 키체인·그립톡 시리즈를 제작한 바 있음\n- 두 팀은 서로의 프로젝트를 묻고 답하는 인터뷰 형식으로 창립기념일 경험을 공유\n\n## 의미\n산돌이 42번째 창립기념일을 맞아 내부 구성원 결속과 외부 브랜드 경험을 동시에 챙기며, 회사의 헤리티지를 다양한 방식으로 전달하려는 시도를 보여준다.",
+    "company": "산돌",
+    "category": "디자인툴",
+    "date": "2026-12-29",
+    "tags": [
+      "산돌",
+      "창립기념일",
+      "브랜드굿즈",
+      "운동회",
+      "폰트기업"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://www.sandoll.co.kr/story_backup/?idx=177457285&bmode=view",
+    "sourceName": "산돌 공식",
+    "sources": [
+      {
+        "url": "https://www.sandoll.co.kr/story_backup/?idx=177457285&bmode=view",
+        "name": "산돌 공식 — 산돌 42번째 생일에 생긴 일"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": [
+      {
+        "name": "네이버 카페 검색: 산돌",
+        "url": "https://cafe.naver.com/ArticleSearchList.nhn?search.query=%EC%82%B0%EB%8F%8C"
+      },
+      {
+        "name": "네이버 카페 검색: 산돌캔버스",
+        "url": "https://cafe.naver.com/ArticleSearchList.nhn?search.query=%EC%82%B0%EB%8F%8C%EC%BA%94%EB%B2%84%EC%8A%A4"
+      },
+      {
+        "name": "클리앙 검색: 산돌",
+        "url": "https://www.clien.net/service/search?q=%EC%82%B0%EB%8F%8C&sort=latest"
+      },
+      {
+        "name": "Reddit r/typography",
+        "url": "https://www.reddit.com/r/typography/new/"
+      }
+    ],
+    "slug": "sandoll-vip-sandoll-birthday",
+    "draft": false,
+    "id": "1868"
+  },
+  {
+    "title": "Anthropic Claude로 직접 만든 AI 학습 계획, 후반부에서 배운 것들",
+    "summary": "한 시니어 프로덕트 디자이너 지망생이 채용 공고에서 반복적으로 등장하는 AI 역량을 갖추기 위해 Claude를 활용해 맞춤형 학습 계획을 직접 설계하고 실행했다. 주 40시간, 주 7일 학습을 목표로 했으나 연말 집중력 저하로 당초 11월 22일이던 완료 목표일이 12월 말까지 연장됐다. 이 글은 4주차 이후 학습 과정과 그로부터 얻은 인사이트를 정리한 후속 기고문이다.",
+    "content": "## 주요 내용\n- 필자는 여름부터 디자이너 채용 공고에서 AI 역량이 반복적으로 요구됨을 인식하고, 관련 자료를 수집해 Claude에 입력 후 맞춤형 학습 계획을 생성함\n- 학습 범위는 AI 컨텍스트 이해, 실제 에이전트 구축, 라이브 AI 데모, 평가(evals) 등을 포함\n- 학습 계획은 필자와 Claude 간 협업으로 지속적으로 수정됐으며, 일정이 늘어날 때마다 범위 축소 또는 일정 연장 중 선택해야 했음\n- 완료 목표일이 11월 22일 → 11월 30일 → 12월 4일 → 12월 말 순으로 계속 밀림\n- 이전 기고문(1~3주차)에 이어 이번 글은 4주차 이후 내용을 다룸\n\n## 의미\nAI 도구를 단순히 사용하는 것을 넘어 학습 설계 도구로 활용한 사례로, 실무 디자이너가 AI 역량을 자기주도적으로 습득하는 과정을 구체적으로 보여준다.",
+    "company": "Anthropic",
+    "category": "AI",
+    "date": "2026-12-29",
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "AI학습",
+      "프로덕트디자인",
+      "자기계발"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://uxdesign.cc/i-wrote-my-own-ai-syllabus-heres-what-the-second-half-taught-me-a07173be3b2d?source=rss----138adf9c44c---4",
+    "sourceName": "UX Collective",
+    "sources": [
+      {
+        "url": "https://uxdesign.cc/i-wrote-my-own-ai-syllabus-heres-what-the-second-half-taught-me-a07173be3b2d?source=rss----138adf9c44c---4",
+        "name": "UX Collective — I wrote my own AI syllabus. Here’s what the second half taught me."
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": [
+      {
+        "name": "Reddit r/ClaudeAI",
+        "url": "https://www.reddit.com/r/ClaudeAI/new/"
+      },
+      {
+        "name": "클리앙 검색: 클로드",
+        "url": "https://www.clien.net/service/search?q=%ED%81%B4%EB%A1%9C%EB%93%9C&sort=latest"
+      },
+      {
+        "name": "디스크립 검색: Claude",
+        "url": "https://www.disquiet.io/search?q=Claude"
+      }
+    ],
+    "slug": "anthropic-claude-2",
+    "draft": false,
+    "id": "1869"
+  },
+  {
+    "title": "Instructure, 교육에서 AI 역할에 대한 상반된 시각 담은 연간 글로벌 연구 보고서 발표",
+    "summary": "Instructure가 10개의 연구를 종합한 연간 글로벌 연구 보고서를 발표했다. 보고서는 AI에 대한 낙관론과 함께 비판적 사고, 취업 준비, 학습 성과에 대한 우려가 공존한다는 점을 조명했다.",
+    "content": "## 주요 내용\n- Instructure(Canvas LMS 개발사)가 'Understanding...' 보고서를 2026년 12월 29일 공개\n- 10개의 연구 결과를 종합한 연간 글로벌 리포트\n- AI의 교육적 역할에 대한 낙관론과 함께 비판적 사고, 취업 준비, 학습 성과에 대한 우려가 함께 제기됨\n\n## 의미\nAI가 교육 현장에 빠르게 도입되는 가운데, 긍정적 기대와 부정적 우려가 동시에 존재한다는 점을 글로벌 연구 데이터를 통해 확인했다는 점에서 의의가 있다.",
+    "company": "Canva",
+    "category": "디자인툴",
+    "date": "2026-12-29",
+    "tags": [
+      "AI교육",
+      "Instructure",
+      "Canvas",
+      "에듀테크",
+      "학습성과"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://www.prnewswire.com/news-releases/instructures-year-end-global-research-report-reveals-contrasting-views-on-ais-role-in-education-302975065.html",
+    "sourceName": "PR Newswire Tech",
+    "sources": [
+      {
+        "url": "https://www.prnewswire.com/news-releases/instructures-year-end-global-research-report-reveals-contrasting-views-on-ais-role-in-education-302975065.html",
+        "name": "PR Newswire Tech — Instructure's Year-End Global Research Report Reveals Contrasting Views on AI's Role in Education"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": [
+      {
+        "name": "Reddit r/canva",
+        "url": "https://www.reddit.com/r/canva/new/"
+      },
+      {
+        "name": "Reddit r/graphic_design",
+        "url": "https://www.reddit.com/r/graphic_design/new/"
+      },
+      {
+        "name": "클리앙 검색: 캔바",
+        "url": "https://www.clien.net/service/search?q=%EC%BA%94%EB%B0%94&sort=latest"
+      }
+    ],
+    "slug": "canva-instructure-announce",
+    "draft": false,
+    "id": "1870"
+  },
+  {
+    "slug": "ai-search-5",
+    "title": "AI에 물어보고 검색으로 확인하는 소비자들: 컴스코어 분석으로 본 AI 시대의 소비자 행동 변화",
+    "summary": "AI 도구의 대중화로 소비자의 정보 탐색 행동이 근본적으로 변화하고 있으며, 이는 검색엔진, 광고, e커머스 등 디지털 마케팅 생태계 전반의 재편을 의미한다.",
+    "content": "## 큐레이션 노트\n\nAI 챗봇과 검색의 하이브리드 사용이 새로운 소비자 행동 패턴으로 정착하는 시점이다. 이는 SEO, SEM 중심의 기존 마케팅 전략이 AI 최적화 전략으로 진화해야 함을 시사하며, 기업들이 단순한 검색 순위 개선을 넘어 AI 모델 학습 데이터로서의 가시성까지 확보해야 하는 새로운 경쟁 환경을 조성하고 있다. 이러한 변화를 정량 데이터로 추적하는 것은 마케팅 ROI 재평가와 미디어 플래닝 전략 수립의 필수 기초가 되고 있다.",
+    "company": "AI·테크",
+    "category": "AI",
+    "date": "2026-12-30",
+    "tags": [
+      "AI",
+      "소비자행동",
+      "검색시장",
+      "디지털마케팅",
+      "트렌드분석",
+      "컴스코어"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://www.madtimes.co.kr/news/articleView.html?idxno=30187",
+    "sourceName": "매드타임스",
+    "sources": [
+      {
+        "url": "https://www.madtimes.co.kr/news/articleView.html?idxno=30187",
+        "name": "매드타임스 — \"AI에 묻고 검색으로 확인하는 소비자들\" 컴스코어, AI 시대 소비자 행동 분석"
+      }
+    ],
+    "communityLinks": null,
+    "draft": false,
+    "id": "1871"
   }
 ]
