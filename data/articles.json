@@ -1,5 +1,31 @@
 [
   {
+    "id": "1867",
+    "slug": "the-top-ai-agent-problem-is-270-only-a-few-people-use-it-the",
+    "title": "The Top AI Agent Problem Is 27.0% “Only a Few People Use It” — The System Runs on 3 Layers",
+    "summary": "Among companies that have adopted AI agents, the most common problem was not &#x201C;we don&#x2019;t know how to use it.&#x201D; It was &#x201C;use is",
+    "content": null,
+    "company": "Medium",
+    "category": "이커머스",
+    "date": "2026-12-29",
+    "tags": [
+      "Medium"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://medium.com/@ken.momo.ryou/the-top-ai-agent-problem-is-27-0-only-a-few-people-use-it-the-system-runs-on-3-layers-7a2b402ef6ad?source=rss------small_business-5",
+    "sourceName": "Medium",
+    "sources": [
+      {
+        "url": "https://medium.com/@ken.momo.ryou/the-top-ai-agent-problem-is-27-0-only-a-few-people-use-it-the-system-runs-on-3-layers-7a2b402ef6ad?source=rss------small_business-5",
+        "name": "Medium"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": null,
+    "type": "outlink",
+    "hidden": true
+  },
+  {
     "id": "1861",
     "slug": "why-africa-needs-trade-not-aid",
     "title": "Why Africa needs TRADE, not AID",
@@ -49977,5 +50003,36 @@
     "communityLinks": null,
     "draft": false,
     "id": "1860"
+  },
+  {
+    "title": "무신사, 통합임베딩 RotatE 전환 및 언어모델 결합으로 검색어 개인화 확장",
+    "summary": "무신사 Core-E Personalization 팀은 기존 TransE 기반 통합임베딩을 RotatE로 전환하고, 언어모델을 결합해 검색 키워드도 동일한 임베딩 공간에서 표현할 수 있도록 개선했다. RotatE 전환 결과 추천 상위 10개 중 유저가 실제 반응한 상품 비율(precision@10)이 기존 대비 27% 향상됐다. 이후 언어모델을 결합한 임베딩의 성능은 검색 결과 페이지 상단 배너 선정 실험을 통해 검증했다.",
+    "content": "## 주요 내용\n- 기존 TransE 기반 통합임베딩은 관계를 벡터 이동으로 표현해 복잡한 관계를 담기 어렵다는 한계가 있었음\n- RotatE는 관계를 복소평면 위의 회전으로 표현하며, '함께 구매되는 상품'처럼 방향이 없는 대칭 관계도 180도 회전으로 자연스럽게 모델링 가능\n- TransE, ComplEx, RotatE 세 모델에 손실 함수·네거티브 샘플링 방식·학습 방향 설정을 조합해 비교 실험 진행\n- 최적 구성은 RotatE 기반으로, 기존 운영 구성 대비 precision@10이 27% 향상\n- 이후 언어모델을 결합해 행동 그래프에 없는 검색 키워드도 같은 임베딩 공간에서 표현할 수 있도록 확장\n- 언어모델 결합 임베딩은 검색 결과 페이지 상단 배너 선정 실험으로 성능 검증\n\n## 의미\n통합임베딩 모델을 RotatE로 전환하고 언어모델을 결합함으로써, 기존 행동 데이터 기반 개인화의 한계를 넘어 검색 키워드까지 동일한 표현 공간에서 다룰 수 있게 됐으며, 앱푸시·추천 등 여러 서비스의 개인화 성능을 동시에 개선할 수 있는 기반을 마련했다.",
+    "company": "무신사",
+    "category": "테크블로그",
+    "date": "2026-12-28",
+    "tags": [
+      "무신사",
+      "임베딩",
+      "RotatE",
+      "개인화",
+      "추천시스템",
+      "언어모델",
+      "검색"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://techblog.musinsa.com/%ED%96%89%EB%8F%99%EB%A7%8C-%EC%95%8C%EB%8D%98-%EA%B3%B5%EA%B0%84%EC%9D%B4-%EC%B2%98%EC%9D%8C-%EB%B3%B4%EB%8A%94-%EA%B2%80%EC%83%89%EC%96%B4%EB%A5%BC-%EC%9D%BD%EA%B8%B0%EA%B9%8C%EC%A7%80-dd34de5abd86?source=rss----f107b03c406e---4",
+    "sourceName": "무신사",
+    "sources": [
+      {
+        "url": "https://techblog.musinsa.com/%ED%96%89%EB%8F%99%EB%A7%8C-%EC%95%8C%EB%8D%98-%EA%B3%B5%EA%B0%84%EC%9D%B4-%EC%B2%98%EC%9D%8C-%EB%B3%B4%EB%8A%94-%EA%B2%80%EC%83%89%EC%96%B4%EB%A5%BC-%EC%9D%BD%EA%B8%B0%EA%B9%8C%EC%A7%80-dd34de5abd86?source=rss----f107b03c406e---4",
+        "name": "무신사 — 행동만 알던 공간이 처음 보는 검색어를 읽기까지"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": null,
+    "slug": "-rotate-expand",
+    "draft": false,
+    "id": "1866"
   }
 ]
