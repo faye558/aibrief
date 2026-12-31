@@ -1,5 +1,83 @@
 [
   {
+    "id": "1876",
+    "slug": "ai-is-not-a-race-heres-what-to-measure-instead",
+    "title": "AI Is Not a Race. Here’s What to Measure Instead",
+    "summary": "AI development is often described as a race. Companies compete to release the most powerful model. Countries compete for leadership&#x2026;Continue re",
+    "content": null,
+    "company": "Medium",
+    "category": "이커머스",
+    "date": "2026-12-31",
+    "tags": [
+      "Medium"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://medium.com/@guy.albertini/ai-is-not-a-race-heres-what-to-measure-instead-15f7bce3bb1c?source=rss------small_business-5",
+    "sourceName": "Medium",
+    "sources": [
+      {
+        "url": "https://medium.com/@guy.albertini/ai-is-not-a-race-heres-what-to-measure-instead-15f7bce3bb1c?source=rss------small_business-5",
+        "name": "Medium"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": null,
+    "type": "outlink",
+    "hidden": true
+  },
+  {
+    "id": "1877",
+    "slug": "your-visitors-left-without-enquiring-remarketing-is-how-you",
+    "title": "Your Visitors Left Without Enquiring. Remarketing Is How You Get Them Back.",
+    "summary": "Most local customers need a second reminder, not a bigger first ad.Continue reading on Medium »",
+    "content": null,
+    "company": "Medium",
+    "category": "이커머스",
+    "date": "2026-12-31",
+    "tags": [
+      "Medium"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://medium.com/@adsverse/your-visitors-left-without-enquiring-remarketing-is-how-you-get-them-back-ffad8add0824?source=rss------small_business-5",
+    "sourceName": "Medium",
+    "sources": [
+      {
+        "url": "https://medium.com/@adsverse/your-visitors-left-without-enquiring-remarketing-is-how-you-get-them-back-ffad8add0824?source=rss------small_business-5",
+        "name": "Medium"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": null,
+    "type": "outlink",
+    "hidden": true
+  },
+  {
+    "id": "1878",
+    "slug": "digital-holding-club-2027-temu-tiktok-shop-etsy-allegro-zala",
+    "title": "Digital Holding Club 2027: Temu, TikTok Shop, Etsy, Allegro & Zalando mit One Upload AI und Odoo…",
+    "summary": "Wer 2027 im europ&#xE4;ischen Onlinehandel neue Umsatzpotenziale erschlie&#xDF;en will, setzt neben Amazon und eBay gezielt auf Social Commerce und&#x",
+    "content": null,
+    "company": "Medium",
+    "category": "이커머스",
+    "date": "2026-12-31",
+    "tags": [
+      "Medium"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://medium.com/@alaaalfasoftware/digital-holding-club-2027-temu-tiktok-shop-etsy-allegro-zalando-mit-one-upload-ai-und-odoo-47adcaf351e3?source=rss------ecommerce-5",
+    "sourceName": "Medium",
+    "sources": [
+      {
+        "url": "https://medium.com/@alaaalfasoftware/digital-holding-club-2027-temu-tiktok-shop-etsy-allegro-zalando-mit-one-upload-ai-und-odoo-47adcaf351e3?source=rss------ecommerce-5",
+        "name": "Medium"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": null,
+    "type": "outlink",
+    "hidden": true
+  },
+  {
     "id": "1874",
     "slug": "ai-marketing-trends-2027-8-shifts-in-ads-ai-search-and-agent",
     "title": "AI Marketing Trends 2027: 8 Shifts in Ads, AI Search and Agents",
@@ -50297,5 +50375,47 @@
     "slug": "-mysql-cdc-flink",
     "draft": false,
     "id": "1873"
+  },
+  {
+    "title": "Google·UX Collective: AI가 UX 설계 방식을 바꾼다 — '의도 기반 상호작용' 패러다임 부상",
+    "summary": "AI가 UX 디자인의 기본 전제를 바꾸고 있다. 사용자가 원하는 결과를 직접 말로 설명하면 시스템이 의도를 해석해 응답하는 '의도 기반 결과 지정(intent-based outcome specification)' 방식이 등장하고 있다. 이에 따라 검색, 필터, 카드, 비교 도구 등 기존 UI 컴포넌트들도 새로운 기능과 상태를 갖추며 진화하고 있다.",
+    "content": "## 주요 내용\n- 야콥 닐슨(Jakob Nielsen)이 명명한 '의도 기반 결과 지정' 개념 등장: 사용자가 원하는 결과를 설명하면 AI 시스템이 맥락을 파악해 응답\n- 기존의 사전 정의된 경로·동작 중심 인터페이스와 함께, 대화·맥락·자율성을 처리하는 AI UX 패턴이 새롭게 출현\n- 검색 필드가 자연어 쿼리를 수용하고, 필터는 시스템이 요청을 어떻게 해석했는지 사용자에게 보여주며 조정 기능 제공\n- Google AI Mode 사례: 비교 테이블이 항상 동일한 속성을 표시하는 대신, 특정 요청에 관련된 기능을 강조하는 방식으로 콘텐츠 구성\n- 사용자 흐름, 내비게이션 방식, 시스템 이해 방식, 기대치 모두 변화 중\n\n## 의미\nAI 도입으로 인터랙션 디자인의 언어 자체가 진화하고 있으며, 기존 UI 컴포넌트들이 단순 기능을 넘어 사용자 의도를 반영하는 새로운 역할을 맡게 되는 패러다임 전환이 가시화되고 있다.",
+    "company": "Google",
+    "category": "AI",
+    "date": "2026-12-31",
+    "tags": [
+      "AI UX",
+      "인터랙션 디자인",
+      "Google AI",
+      "의도 기반 UI",
+      "UX 트렌드"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://uxdesign.cc/beyond-the-interface-how-ai-is-rewriting-ux-df8110a2cfc0?source=rss----138adf9c44c---4",
+    "sourceName": "UX Collective",
+    "sources": [
+      {
+        "url": "https://uxdesign.cc/beyond-the-interface-how-ai-is-rewriting-ux-df8110a2cfc0?source=rss----138adf9c44c---4",
+        "name": "UX Collective — Beyond the interface: how AI is rewriting UX"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": [
+      {
+        "name": "Reddit r/Gemini",
+        "url": "https://www.reddit.com/r/Gemini/new/"
+      },
+      {
+        "name": "Reddit r/artificial",
+        "url": "https://www.reddit.com/r/artificial/new/"
+      },
+      {
+        "name": "클리앙 검색: 제미나이",
+        "url": "https://www.clien.net/service/search?q=%EC%A0%9C%EB%AF%B8%EB%82%98%EC%9D%B4&sort=latest"
+      }
+    ],
+    "slug": "google-collective",
+    "draft": false,
+    "id": "1875"
   }
 ]
