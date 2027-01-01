@@ -1,5 +1,57 @@
 [
   {
+    "id": "1881",
+    "slug": "what-ai-automation-actually-does-for-a-small-business-today",
+    "title": "What AI automation actually does for a small business today",
+    "summary": "Most of what a small business calls AI is one of four jobs, and none of them is a robot that runs the company.Continue reading on Medium »",
+    "content": null,
+    "company": "Medium",
+    "category": "이커머스",
+    "date": "2027-01-01",
+    "tags": [
+      "Medium"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://medium.com/@devesh_sarkaar/what-ai-automation-actually-does-for-a-small-business-today-9b0485dcf742?source=rss------small_business-5",
+    "sourceName": "Medium",
+    "sources": [
+      {
+        "url": "https://medium.com/@devesh_sarkaar/what-ai-automation-actually-does-for-a-small-business-today-9b0485dcf742?source=rss------small_business-5",
+        "name": "Medium"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": null,
+    "type": "outlink",
+    "hidden": false
+  },
+  {
+    "id": "1880",
+    "slug": "ai-adopters-grew-headcount-39-vs-11-cutting-a-14-day-playboo",
+    "title": "AI Adopters Grew Headcount 39% vs 11% Cutting: A 14-Day Playbook to Protect Entry-Level Work",
+    "summary": "The story that AI is wiping out jobs still does not match the employment numbers. In the OECD&#x2019;s 2026 surveys, 39% of AI-adopting employers&#x20",
+    "content": null,
+    "company": "Medium",
+    "category": "이커머스",
+    "date": "2027-01-01",
+    "tags": [
+      "Medium"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://medium.com/@ken.momo.ryou/ai-adopters-grew-headcount-39-vs-11-cutting-a-14-day-playbook-to-protect-entry-level-work-37b74844677f?source=rss------small_business-5",
+    "sourceName": "Medium",
+    "sources": [
+      {
+        "url": "https://medium.com/@ken.momo.ryou/ai-adopters-grew-headcount-39-vs-11-cutting-a-14-day-playbook-to-protect-entry-level-work-37b74844677f?source=rss------small_business-5",
+        "name": "Medium"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": null,
+    "type": "outlink",
+    "hidden": true
+  },
+  {
     "id": "1876",
     "slug": "ai-is-not-a-race-heres-what-to-measure-instead",
     "title": "AI Is Not a Race. Here’s What to Measure Instead",
@@ -50417,5 +50469,47 @@
     "slug": "google-collective",
     "draft": false,
     "id": "1875"
+  },
+  {
+    "title": "ASI, 2026 프로모션 제품 올해의 상품으로 '캔버스 토트백' 선정",
+    "summary": "ASI(Advertising Specialty Institute)가 캔버스 토트백을 2026년 올해의 프로모션 제품으로 선정했다. 트레이더 조(Trader Joe's)의 미니 토트백이 바이럴 인기를 끌면서 브랜드 굿즈 수요를 견인한 것이 주요 배경이다.",
+    "content": "## 주요 내용\n- ASI가 캔버스 토트백을 2026 올해의 프로모션 제품으로 선정\n- 트레이더 조 미니 토트백의 바이럴 인기와 스퀴시(squishies) 트렌드가 브랜드 굿즈 수요 증가를 주도\n- 소비자 트렌드가 프로모션 제품 산업 전반을 재편하고 있음\n\n## 의미\n바이럴 소비자 트렌드가 프로모션 제품 업계 선택에 직접적인 영향을 미치고 있음을 보여주는 사례로, 일상 소품이 브랜드 마케팅 핵심 수단으로 부상하고 있다.",
+    "company": "Canva",
+    "category": "디자인툴",
+    "date": "2026-12-31",
+    "tags": [
+      "캔버스토트백",
+      "프로모션제품",
+      "ASI",
+      "브랜드굿즈",
+      "소비자트렌드"
+    ],
+    "imageUrl": null,
+    "sourceUrl": "https://www.prnewswire.com/news-releases/asi-names-canvas-tote-bags-2026-promotional-product-of-the-year-302977145.html",
+    "sourceName": "PR Newswire Tech",
+    "sources": [
+      {
+        "url": "https://www.prnewswire.com/news-releases/asi-names-canvas-tote-bags-2026-promotional-product-of-the-year-302977145.html",
+        "name": "PR Newswire Tech — ASI Names Canvas Tote Bags 2026 Promotional Product of the Year"
+      }
+    ],
+    "communityReaction": null,
+    "communityLinks": [
+      {
+        "name": "Reddit r/canva",
+        "url": "https://www.reddit.com/r/canva/new/"
+      },
+      {
+        "name": "Reddit r/graphic_design",
+        "url": "https://www.reddit.com/r/graphic_design/new/"
+      },
+      {
+        "name": "클리앙 검색: 캔바",
+        "url": "https://www.clien.net/service/search?q=%EC%BA%94%EB%B0%94&sort=latest"
+      }
+    ],
+    "slug": "canva-asi",
+    "draft": false,
+    "id": "1879"
   }
 ]
